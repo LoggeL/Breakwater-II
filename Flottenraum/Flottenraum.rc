@@ -1,0 +1,26 @@
+#include <winver.h>
+101 ICON "Hull10.ico"
+1 VERSIONINFO
+FILEVERSION 1,0,10,1
+PRODUCTVERSION 1,0,10,1
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040704b0"
+  BEGIN
+   VALUE "FileDescription", "Flottenraum"
+   VALUE "FileVersion", "1.0.10.1"
+   VALUE "ProductName", "Breakwater II"
+   VALUE "ProductVersion", "1.0.10.1"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x407, 1200
+ END
+END

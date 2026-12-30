@@ -1,0 +1,5 @@
+# Preserve renderer source and stage metadata byte for byte on both platforms.
+Flottenraum/** -text
+*.bin binary
+*.ico binary
+*.jpg binary

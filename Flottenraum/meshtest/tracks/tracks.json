@@ -1,0 +1,8630 @@
+{
+  "nf": 3907,
+  "frames": 3907,
+  "fps": 24,
+  "width": 1920,
+  "height": 816,
+  "format": "float32 LE, row-major, frame first",
+  "files": {
+    "clock.bin": {
+      "shape": [
+        3907,
+        4
+      ],
+      "bytes": 62512,
+      "fields": "t_s plate_t_s camera_frame source_frame",
+      "sha256": "119e1ab9874df3487271ca05665cac61386fe76c727119a29194aa9ea85ea6f9"
+    },
+    "actor.bin": {
+      "shape": [
+        3907,
+        28,
+        8
+      ],
+      "bytes": 3500672,
+      "fields": "p.xyz visible quaternion.wxyz",
+      "sha256": "f12be3bd9530f129c1e1dd67405b14687e4f96f138e300e842200198ec3056b9"
+    },
+    "water.bin": {
+      "shape": [
+        3907,
+        4
+      ],
+      "bytes": 62512,
+      "fields": "x_m crest_y_m mean_sea_z_m crest_height_m",
+      "sha256": "c63cc75d5c1a0430fe543696d02ff2f9adf3b943246e7243a201813ff604d41b"
+    },
+    "camera.bin": {
+      "shape": [
+        3907,
+        16
+      ],
+      "bytes": 250048,
+      "fields": "eye.xyz right.xyz up.xyz gaze.xyz focal_px shift_x_px shift_y_px shutter",
+      "sha256": "256b29e8c98f54bf23822fc38d6e0b4b370b8757c6df698635139fcdca8bc177"
+    },
+    "cameraB.bin": {
+      "shape": [
+        3907,
+        16
+      ],
+      "bytes": 250048,
+      "fields": "eye.xyz right.xyz up.xyz gaze.xyz focal_px shift_x_px shift_y_px shutter",
+      "sha256": "85ddcac597150f2c9a9590c6abada746a213791715c07f11041a38ad2ba2c77b"
+    },
+    "engine.bin": {
+      "shape": [
+        3907,
+        81,
+        16
+      ],
+      "bytes": 20253888,
+      "fields": "p.xyz r d.xyz length axis_x.xyz gain blue lift jet id",
+      "sha256": "9b100382a53175653fe2282fd8b77c72763644f23f4ca1e4ca716df6b5af45ed"
+    },
+    "round.bin": {
+      "shape": [
+        3907,
+        16,
+        16
+      ],
+      "bytes": 4000768,
+      "fields": "previous.xyz radius_m current.xyz length_m rgb gain id from_index to_index contact_step",
+      "sha256": "169768d94699a7afa87dd7d0ca2099e11abca1fa358d400f3f93f7c37b038fe6"
+    },
+    "impact.bin": {
+      "shape": [
+        3907,
+        32,
+        16
+      ],
+      "bytes": 8001536,
+      "fields": "point.xyz radius_m direction.xyz age_s rgb gain id actor_index type life_s",
+      "sha256": "c1d1a2c9d913b701cfbde69a78a276e7c5cd0741b24a1f52fc9ffa543be4a8e8"
+    },
+    "muzzle.bin": {
+      "shape": [
+        3907,
+        32,
+        16
+      ],
+      "bytes": 8001536,
+      "fields": "point.xyz radius_m direction.xyz age_s rgb gain id actor_index type life_s",
+      "sha256": "f17c872356a407b56e8c713001e6603ba699df0168389114fb963595250f8753"
+    }
+  },
+  "engines": [
+    {
+      "id": 0,
+      "name": "BW0  /  Auftrieb 2",
+      "actor": "BW0",
+      "actor_index": 0,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -143.0,
+        -124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1813
+    },
+    {
+      "id": 1,
+      "name": "BW0  /  Auftrieb 3",
+      "actor": "BW0",
+      "actor_index": 0,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        367.0,
+        -124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1425
+    },
+    {
+      "id": 2,
+      "name": "BW0  /  Auftrieb 5",
+      "actor": "BW0",
+      "actor_index": 0,
+      "type": "lift",
+      "station": 4,
+      "local": [
+        -143.0,
+        124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1846
+    },
+    {
+      "id": 3,
+      "name": "BW1  /  Auftrieb 6",
+      "actor": "BW1",
+      "actor_index": 1,
+      "type": "lift",
+      "station": 5,
+      "local": [
+        367.0,
+        124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1826
+    },
+    {
+      "id": 4,
+      "name": "BW3  /  Auftrieb 4",
+      "actor": "BW3",
+      "actor_index": 3,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        -608.0,
+        124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1837
+    },
+    {
+      "id": 5,
+      "name": "BW3  /  Längsschub 1",
+      "actor": "BW3",
+      "actor_index": 3,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -881.1799926757812,
+        130.6699981689453,
+        -4.879000186920166
+      ],
+      "active": 1832
+    },
+    {
+      "id": 6,
+      "name": "BW3  /  Längsschub 2",
+      "actor": "BW3",
+      "actor_index": 3,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -881.1799926757812,
+        185.3300018310547,
+        -4.879000186920166
+      ],
+      "active": 1832
+    },
+    {
+      "id": 7,
+      "name": "BW4  /  Auftrieb 1",
+      "actor": "BW4",
+      "actor_index": 4,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -608.0,
+        -124.88999938964844,
+        -165.1150016784668
+      ],
+      "active": 1878
+    },
+    {
+      "id": 8,
+      "name": "BW4  /  Längsschub 1",
+      "actor": "BW4",
+      "actor_index": 4,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -881.1799926757812,
+        -185.3300018310547,
+        -4.879000186920166
+      ],
+      "active": 1834
+    },
+    {
+      "id": 9,
+      "name": "BW4  /  Längsschub 2",
+      "actor": "BW4",
+      "actor_index": 4,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -881.1799926757812,
+        -130.6699981689453,
+        -4.879000186920166
+      ],
+      "active": 1834
+    },
+    {
+      "id": 10,
+      "name": "AV  /  Auftrieb 1",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -601.0,
+        0.0,
+        -88.3985366821289
+      ],
+      "active": 3907
+    },
+    {
+      "id": 11,
+      "name": "AV  /  Auftrieb 2",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -268.0,
+        0.0,
+        -90.73999786376953
+      ],
+      "active": 3907
+    },
+    {
+      "id": 12,
+      "name": "AV  /  Auftrieb 3",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        94.0,
+        0.0,
+        -90.73999786376953
+      ],
+      "active": 3907
+    },
+    {
+      "id": 13,
+      "name": "AV  /  Auftrieb 4",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        435.0,
+        0.0,
+        -88.02124786376953
+      ],
+      "active": 3907
+    },
+    {
+      "id": 14,
+      "name": "AV  /  Längsschub 1",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -810.1959838867188,
+        -83.0199966430664,
+        -16.417999267578125
+      ],
+      "active": 3907
+    },
+    {
+      "id": 15,
+      "name": "AV  /  Längsschub 2",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -810.1959838867188,
+        -41.5099983215332,
+        -16.417999267578125
+      ],
+      "active": 3907
+    },
+    {
+      "id": 16,
+      "name": "AV  /  Längsschub 3",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "axial",
+      "station": 2,
+      "local": [
+        -810.1959838867188,
+        0.0,
+        -16.417999267578125
+      ],
+      "active": 3907
+    },
+    {
+      "id": 17,
+      "name": "AV  /  Längsschub 4",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "axial",
+      "station": 3,
+      "local": [
+        -810.1959838867188,
+        41.5099983215332,
+        -16.417999267578125
+      ],
+      "active": 3907
+    },
+    {
+      "id": 18,
+      "name": "AV  /  Längsschub 5",
+      "actor": "AV",
+      "actor_index": 5,
+      "type": "axial",
+      "station": 4,
+      "local": [
+        -810.1959838867188,
+        83.0199966430664,
+        -16.417999267578125
+      ],
+      "active": 3907
+    },
+    {
+      "id": 19,
+      "name": "SN_B  /  Auftrieb 1",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -64.00000190734863,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 20,
+      "name": "SN_B  /  Auftrieb 2",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -31.19999885559082,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 21,
+      "name": "SN_B  /  Auftrieb 3",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        45.89999961853027,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 22,
+      "name": "SN_B  /  Auftrieb 4",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        66.10000038146973,
+        0.0,
+        -10.5600004196167
+      ],
+      "active": 3907
+    },
+    {
+      "id": 23,
+      "name": "SN_B  /  Längsschub 1",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -81.7760009765625,
+        -7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 24,
+      "name": "SN_B  /  Längsschub 2",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -81.7760009765625,
+        0.0,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 25,
+      "name": "SN_B  /  Längsschub 3",
+      "actor": "SN_B",
+      "actor_index": 8,
+      "type": "axial",
+      "station": 2,
+      "local": [
+        -81.7760009765625,
+        7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 26,
+      "name": "JET_H  /  Längsschub 1",
+      "actor": "JET_H",
+      "actor_index": 9,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    },
+    {
+      "id": 27,
+      "name": "JET_H  /  Längsschub 2",
+      "actor": "JET_H",
+      "actor_index": 9,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    },
+    {
+      "id": 28,
+      "name": "SN_C  /  Auftrieb 1",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -64.00000190734863,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 29,
+      "name": "SN_C  /  Auftrieb 2",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -31.19999885559082,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 30,
+      "name": "SN_C  /  Auftrieb 3",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        45.89999961853027,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 31,
+      "name": "SN_C  /  Auftrieb 4",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        66.10000038146973,
+        0.0,
+        -10.5600004196167
+      ],
+      "active": 3907
+    },
+    {
+      "id": 32,
+      "name": "SN_C  /  Längsschub 1",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -81.7760009765625,
+        -7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 33,
+      "name": "SN_C  /  Längsschub 2",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -81.7760009765625,
+        0.0,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 34,
+      "name": "SN_C  /  Längsschub 3",
+      "actor": "SN_C",
+      "actor_index": 10,
+      "type": "axial",
+      "station": 2,
+      "local": [
+        -81.7760009765625,
+        7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 35,
+      "name": "SN_D  /  Auftrieb 1",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -64.00000190734863,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 36,
+      "name": "SN_D  /  Auftrieb 2",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -31.19999885559082,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 37,
+      "name": "SN_D  /  Auftrieb 3",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        45.89999961853027,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 3907
+    },
+    {
+      "id": 38,
+      "name": "SN_D  /  Auftrieb 4",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        66.10000038146973,
+        0.0,
+        -10.5600004196167
+      ],
+      "active": 3907
+    },
+    {
+      "id": 39,
+      "name": "SN_D  /  Längsschub 1",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -81.7760009765625,
+        -7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 40,
+      "name": "SN_D  /  Längsschub 2",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -81.7760009765625,
+        0.0,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 41,
+      "name": "SN_D  /  Längsschub 3",
+      "actor": "SN_D",
+      "actor_index": 11,
+      "type": "axial",
+      "station": 2,
+      "local": [
+        -81.7760009765625,
+        7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 3907
+    },
+    {
+      "id": 42,
+      "name": "PK_A  /  Auftrieb 1",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -67.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 3907
+    },
+    {
+      "id": 43,
+      "name": "PK_A  /  Auftrieb 2",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -26.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 570
+    },
+    {
+      "id": 44,
+      "name": "PK_A  /  Auftrieb 3",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        15.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 3907
+    },
+    {
+      "id": 45,
+      "name": "PK_A  /  Auftrieb 4",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        51.0,
+        0.0,
+        -9.680999755859375
+      ],
+      "active": 3907
+    },
+    {
+      "id": 46,
+      "name": "PK_A  /  Längsschub 1",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -91.63800048828125,
+        -5.934000015258789,
+        0.9179999828338623
+      ],
+      "active": 3907
+    },
+    {
+      "id": 47,
+      "name": "PK_A  /  Längsschub 2",
+      "actor": "PK_A",
+      "actor_index": 12,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -91.63800048828125,
+        5.934000015258789,
+        0.9179999828338623
+      ],
+      "active": 3907
+    },
+    {
+      "id": 48,
+      "name": "PK_B  /  Auftrieb 1",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -67.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 3907
+    },
+    {
+      "id": 49,
+      "name": "PK_B  /  Auftrieb 2",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -26.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 3907
+    },
+    {
+      "id": 50,
+      "name": "PK_B  /  Auftrieb 3",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        15.0,
+        0.0,
+        -10.213000297546387
+      ],
+      "active": 3907
+    },
+    {
+      "id": 51,
+      "name": "PK_B  /  Auftrieb 4",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        51.0,
+        0.0,
+        -9.680999755859375
+      ],
+      "active": 3907
+    },
+    {
+      "id": 52,
+      "name": "PK_B  /  Längsschub 1",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -91.63800048828125,
+        -5.934000015258789,
+        0.9179999828338623
+      ],
+      "active": 3907
+    },
+    {
+      "id": 53,
+      "name": "PK_B  /  Längsschub 2",
+      "actor": "PK_B",
+      "actor_index": 13,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -91.63800048828125,
+        5.934000015258789,
+        0.9179999828338623
+      ],
+      "active": 3907
+    },
+    {
+      "id": 54,
+      "name": "SN_A0  /  Auftrieb 1",
+      "actor": "SN_A0",
+      "actor_index": 14,
+      "type": "lift",
+      "station": 0,
+      "local": [
+        -64.00000190734863,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 697
+    },
+    {
+      "id": 55,
+      "name": "SN_A0  /  Auftrieb 2",
+      "actor": "SN_A0",
+      "actor_index": 14,
+      "type": "lift",
+      "station": 1,
+      "local": [
+        -31.19999885559082,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 692
+    },
+    {
+      "id": 56,
+      "name": "SN_A0  /  Längsschub 1",
+      "actor": "SN_A0",
+      "actor_index": 14,
+      "type": "axial",
+      "station": 0,
+      "local": [
+        -81.7760009765625,
+        -7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 691
+    },
+    {
+      "id": 57,
+      "name": "SN_A0  /  Längsschub 2",
+      "actor": "SN_A0",
+      "actor_index": 14,
+      "type": "axial",
+      "station": 1,
+      "local": [
+        -81.7760009765625,
+        0.0,
+        0.13300000131130219
+      ],
+      "active": 695
+    },
+    {
+      "id": 58,
+      "name": "SN_A0  /  Längsschub 3",
+      "actor": "SN_A0",
+      "actor_index": 14,
+      "type": "axial",
+      "station": 2,
+      "local": [
+        -81.7760009765625,
+        7.63700008392334,
+        0.13300000131130219
+      ],
+      "active": 700
+    },
+    {
+      "id": 59,
+      "name": "SN_A2  /  Auftrieb 3",
+      "actor": "SN_A2",
+      "actor_index": 15,
+      "type": "lift",
+      "station": 2,
+      "local": [
+        45.89999961853027,
+        0.0,
+        -11.350000381469727
+      ],
+      "active": 689
+    },
+    {
+      "id": 60,
+      "name": "SN_A2  /  Auftrieb 4",
+      "actor": "SN_A2",
+      "actor_index": 15,
+      "type": "lift",
+      "station": 3,
+      "local": [
+        66.10000038146973,
+        0.0,
+        -10.5600004196167
+      ],
+      "active": 694
+    },
+    {
+      "id": 61,
+      "name": "JET_A  /  Längsschub 1",
+      "actor": "JET_A",
+      "actor_index": 17,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3198
+    },
+    {
+      "id": 62,
+      "name": "JET_A  /  Längsschub 2",
+      "actor": "JET_A",
+      "actor_index": 17,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3198
+    },
+    {
+      "id": 63,
+      "name": "JET_B  /  Längsschub 1",
+      "actor": "JET_B",
+      "actor_index": 18,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3201
+    },
+    {
+      "id": 64,
+      "name": "JET_B  /  Längsschub 2",
+      "actor": "JET_B",
+      "actor_index": 18,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3201
+    },
+    {
+      "id": 65,
+      "name": "JET_C  /  Längsschub 1",
+      "actor": "JET_C",
+      "actor_index": 19,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3204
+    },
+    {
+      "id": 66,
+      "name": "JET_C  /  Längsschub 2",
+      "actor": "JET_C",
+      "actor_index": 19,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3204
+    },
+    {
+      "id": 67,
+      "name": "JET_F0  /  Längsschub 1",
+      "actor": "JET_F0",
+      "actor_index": 20,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 107
+    },
+    {
+      "id": 68,
+      "name": "JET_F0  /  Längsschub 2",
+      "actor": "JET_F0",
+      "actor_index": 20,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 97
+    },
+    {
+      "id": 69,
+      "name": "JET_D  /  Längsschub 1",
+      "actor": "JET_D",
+      "actor_index": 22,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2907
+    },
+    {
+      "id": 70,
+      "name": "JET_D  /  Längsschub 2",
+      "actor": "JET_D",
+      "actor_index": 22,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2907
+    },
+    {
+      "id": 71,
+      "name": "JET_G  /  Längsschub 1",
+      "actor": "JET_G",
+      "actor_index": 23,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 1486
+    },
+    {
+      "id": 72,
+      "name": "JET_G  /  Längsschub 2",
+      "actor": "JET_G",
+      "actor_index": 23,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 1486
+    },
+    {
+      "id": 73,
+      "name": "JET_R  /  Längsschub 1",
+      "actor": "JET_R",
+      "actor_index": 24,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    },
+    {
+      "id": 74,
+      "name": "JET_R  /  Längsschub 2",
+      "actor": "JET_R",
+      "actor_index": 24,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    },
+    {
+      "id": 75,
+      "name": "JET_E  /  Längsschub 1",
+      "actor": "JET_E",
+      "actor_index": 25,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2382
+    },
+    {
+      "id": 76,
+      "name": "JET_E  /  Längsschub 2",
+      "actor": "JET_E",
+      "actor_index": 25,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2382
+    },
+    {
+      "id": 77,
+      "name": "JET_T  /  Längsschub 1",
+      "actor": "JET_T",
+      "actor_index": 26,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2972
+    },
+    {
+      "id": 78,
+      "name": "JET_T  /  Längsschub 2",
+      "actor": "JET_T",
+      "actor_index": 26,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 2972
+    },
+    {
+      "id": 79,
+      "name": "JET_W  /  Längsschub 1",
+      "actor": "JET_W",
+      "actor_index": 27,
+      "type": "afterburner",
+      "station": 0,
+      "local": [
+        -9.618000030517578,
+        -1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    },
+    {
+      "id": 80,
+      "name": "JET_W  /  Längsschub 2",
+      "actor": "JET_W",
+      "actor_index": 27,
+      "type": "afterburner",
+      "station": 1,
+      "local": [
+        -9.618000030517578,
+        1.725000023841858,
+        0.09600000083446503
+      ],
+      "active": 3907
+    }
+  ],
+  "flights": [
+    {
+      "kind": "flight",
+      "name": "Scar / glancing",
+      "to": "BW2",
+      "start": 424.234,
+      "end": 505.0,
+      "p0": [
+        4451.420881651807,
+        -857.4916818610499,
+        2095.0928737087847
+      ],
+      "p1": [
+        -7918.66567387692,
+        -504.9106858736909,
+        1436.8015555409368
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          424.234,
+          4451.420881651807,
+          -857.4916818610499,
+          2095.0928737087847
+        ],
+        [
+          462.0,
+          -7076.557858372912,
+          -173.62404446687896,
+          1331.9022647050074
+        ],
+        [
+          464.7,
+          -7136.516029253126,
+          -174.21178891880905,
+          1325.6382015490642
+        ],
+        [
+          505.0,
+          -7918.66567387692,
+          -504.9106858736909,
+          1436.8015555409368
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": -1,
+      "length": 16.5,
+      "id": 0,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.0360000133514404,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 23.255760102272035
+    },
+    {
+      "kind": "flight",
+      "name": "Companion / wide",
+      "to": "BW2",
+      "start": 424.67,
+      "end": 468.0,
+      "p0": [
+        4447.657953831049,
+        -904.9764814795348,
+        2097.9172510013295
+      ],
+      "p1": [
+        -8281.186434306688,
+        -664.3317543446199,
+        1470.717528650516
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          424.67,
+          4447.657953831049,
+          -904.9764814795348,
+          2097.9172510013295
+        ],
+        [
+          468.0,
+          -8281.186434306688,
+          -664.3317543446199,
+          1470.717528650516
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": 1,
+      "length": 16.5,
+      "id": 1,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.0360000133514404,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 23.255760102272035
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 1",
+      "to": "SN_C",
+      "start": 533.7,
+      "end": 542.22,
+      "p0": [
+        -3433.823541299197,
+        -1503.3114571879985,
+        1847.217606961469
+      ],
+      "p1": [
+        -4150.635,
+        -1648.0,
+        1816.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          533.7,
+          -3433.823541299197,
+          -1503.3114571879985,
+          1847.217606961469
+        ],
+        [
+          542.22,
+          -4150.635,
+          -1648.0,
+          1816.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 2,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 1",
+      "to": "PK_A",
+      "start": 535.66,
+      "end": 552.17,
+      "p0": [
+        -3912.746549598048,
+        -1624.5065148913247,
+        1808.4133316078799
+      ],
+      "p1": [
+        -2414.5891666666666,
+        -1438.0,
+        1854.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          535.66,
+          -3912.746549598048,
+          -1624.5065148913247,
+          1808.4133316078799
+        ],
+        [
+          552.17,
+          -2414.5891666666666,
+          -1438.0,
+          1854.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 4.87,
+      "id": 3,
+      "slot": 1,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 2",
+      "to": "SN_C",
+      "start": 540.69,
+      "end": 548.13,
+      "p0": [
+        -3458.081024164456,
+        -1494.49059764008,
+        1839.4947445122825
+      ],
+      "p1": [
+        -4136.3525,
+        -1615.0,
+        1832.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          540.69,
+          -3458.081024164456,
+          -1494.49059764008,
+          1839.4947445122825
+        ],
+        [
+          548.13,
+          -4136.3525,
+          -1615.0,
+          1832.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 4,
+      "slot": 2,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 3",
+      "to": "SN_C",
+      "start": 549.69,
+      "end": 557.2,
+      "p0": [
+        -3486.7253307677065,
+        -1495.4599091351367,
+        1829.6443682517602
+      ],
+      "p1": [
+        -4114.4333333333325,
+        -1665.0,
+        1810.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          549.69,
+          -3486.7253307677065,
+          -1495.4599091351367,
+          1829.6443682517602
+        ],
+        [
+          557.2,
+          -4114.4333333333325,
+          -1665.0,
+          1810.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 5,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / aft cut",
+      "to": "PK_A",
+      "start": 553.67,
+      "end": 559.6239055119406,
+      "p0": [
+        -3869.097221015199,
+        -1625.0752734237458,
+        1808.2770641684501
+      ],
+      "p1": [
+        -3459.268713257855,
+        -1499.545641783517,
+        1817.6569548965274
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          553.67,
+          -3869.097221015199,
+          -1625.0752734237458,
+          1808.2770641684501
+        ],
+        [
+          559.6239055119406,
+          -3459.268713257855,
+          -1499.545641783517,
+          1817.6569548965274
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 4.87,
+      "id": 6,
+      "slot": 3,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 3",
+      "to": "PK_A",
+      "start": 561.62,
+      "end": 575.92,
+      "p0": [
+        -3851.6741551568316,
+        -1619.761521562569,
+        1809.5185231549242
+      ],
+      "p1": [
+        -2503.1933333333336,
+        -1164.0,
+        1949.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          561.62,
+          -3851.6741551568316,
+          -1619.761521562569,
+          1809.5185231549242
+        ],
+        [
+          575.92,
+          -2503.1933333333336,
+          -1164.0,
+          1949.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 4.87,
+      "id": 7,
+      "slot": 1,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 4",
+      "to": "SN_C",
+      "start": 566.73,
+      "end": 573.54,
+      "p0": [
+        -3543.7821847422483,
+        -1479.2444844306715,
+        1810.294969592636
+      ],
+      "p1": [
+        -4074.9449999999997,
+        -1625.0,
+        1814.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          566.73,
+          -3543.7821847422483,
+          -1479.2444844306715,
+          1810.294969592636
+        ],
+        [
+          573.54,
+          -4074.9449999999997,
+          -1625.0,
+          1814.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 8,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 4",
+      "to": "PK_A",
+      "start": 576.66,
+      "end": 589.51,
+      "p0": [
+        -3816.2081569579477,
+        -1618.3362178175025,
+        1805.130897452285
+      ],
+      "p1": [
+        -2789.350833333333,
+        -929.0,
+        1592.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          576.66,
+          -3816.2081569579477,
+          -1618.3362178175025,
+          1805.130897452285
+        ],
+        [
+          589.51,
+          -2789.350833333333,
+          -929.0,
+          1592.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 4.87,
+      "id": 9,
+      "slot": 2,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 5",
+      "to": "SN_C",
+      "start": 581.72,
+      "end": 587.35,
+      "p0": [
+        -3583.2519205085237,
+        -1464.1205257599497,
+        1798.0793124382722
+      ],
+      "p1": [
+        -4041.570833333333,
+        -1674.0,
+        1817.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          581.72,
+          -3583.2519205085237,
+          -1464.1205257599497,
+          1798.0793124382722
+        ],
+        [
+          587.35,
+          -4041.570833333333,
+          -1674.0,
+          1817.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 10,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / overhead",
+      "to": "SN_C",
+      "start": 584.65,
+      "end": 595.6,
+      "p0": [
+        4199.02807671844,
+        -772.2064623697769,
+        1930.5187623876595
+      ],
+      "p1": [
+        -4125.633333333333,
+        -1753.0,
+        1682.0
+      ],
+      "hit": false,
+      "partial": true,
+      "points": [
+        [
+          584.65,
+          4199.02807671844,
+          -772.2064623697769,
+          1930.5187623876595
+        ],
+        [
+          595.6,
+          -4125.633333333333,
+          -1753.0,
+          1682.0
+        ]
+      ],
+      "from": "AV",
+      "length": 14.7,
+      "id": 11,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 10,
+      "radius": 2.7047998905181885,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 6",
+      "to": "SN_C",
+      "start": 587.76,
+      "end": 593.09,
+      "p0": [
+        -3600.618405734259,
+        -1449.7173132291691,
+        1789.4352231540302
+      ],
+      "p1": [
+        -4027.6991666666663,
+        -1626.0,
+        1760.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          587.76,
+          -3600.618405734259,
+          -1449.7173132291691,
+          1789.4352231540302
+        ],
+        [
+          593.09,
+          -4027.6991666666663,
+          -1626.0,
+          1760.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 12,
+      "slot": 3,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Snipe / internal detonation",
+      "to": "SN_A1",
+      "start": 608.4,
+      "end": 680.866,
+      "p0": [
+        3709.257563599814,
+        -870.5157953256286,
+        2110.1058272065457
+      ],
+      "p1": [
+        2433.0164248514557,
+        -849.1668019870514,
+        2108.023485400003
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          608.4,
+          3709.257563599814,
+          -870.5157953256286,
+          2110.1058272065457
+        ],
+        [
+          672.0,
+          2452.046686213945,
+          -858.1216659495279,
+          2108.373485400003
+        ],
+        [
+          680.866,
+          2433.0164248514557,
+          -849.1668019870514,
+          2108.023485400003
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": 1,
+      "length": 5.612,
+      "id": 13,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 16,
+      "radius": 1.0326080322265625,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 7.909777526855469
+    },
+    {
+      "kind": "flight",
+      "name": "Anvil / forward pit",
+      "to": "AV",
+      "start": 849.399,
+      "end": 900.1476681523798,
+      "p0": [
+        -5337.64104481295,
+        -162.8530239214586,
+        2063.6270927626133
+      ],
+      "p1": [
+        2622.8676267779906,
+        -853.5625387775297,
+        2084.4177929714983
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          849.399,
+          -5337.64104481295,
+          -162.8530239214586,
+          2063.6270927626133
+        ],
+        [
+          900.1476681523798,
+          2622.8676267779906,
+          -853.5625387775297,
+          2084.4177929714983
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S3",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 14,
+      "slot": 0,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 1",
+      "to": "AV",
+      "start": 849.859,
+      "end": 900.5892681523798,
+      "p0": [
+        -5333.8712373408935,
+        -147.80431160696006,
+        2065.0352874032396
+      ],
+      "p1": [
+        2934.5378806381786,
+        -1363.2159351152088,
+        2237.8122945849213
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          849.859,
+          -5333.8712373408935,
+          -147.80431160696006,
+          2065.0352874032396
+        ],
+        [
+          900.5892681523798,
+          2934.5378806381786,
+          -1363.2159351152088,
+          2237.8122945849213
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S3",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 15,
+      "slot": 1,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 2",
+      "to": "AV",
+      "start": 862.399,
+      "end": 912.6276681523798,
+      "p0": [
+        -4981.224419259048,
+        -155.61325300189898,
+        2075.7460443830055
+      ],
+      "p1": [
+        2981.245664327752,
+        -1182.0577788329285,
+        2291.7792758269948
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          862.399,
+          -4981.224419259048,
+          -155.61325300189898,
+          2075.7460443830055
+        ],
+        [
+          912.6276681523798,
+          2981.245664327752,
+          -1182.0577788329285,
+          2291.7792758269948
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 16,
+      "slot": 2,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 3",
+      "to": "AV",
+      "start": 862.859,
+      "end": 913.0692681523798,
+      "p0": [
+        -4976.4641288190105,
+        -136.86518943269738,
+        2076.360960421973
+      ],
+      "p1": [
+        3055.46509612123,
+        -1236.1199975321306,
+        2346.908835700056
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          862.859,
+          -4976.4641288190105,
+          -136.86518943269738,
+          2076.360960421973
+        ],
+        [
+          913.0692681523798,
+          3055.46509612123,
+          -1236.1199975321306,
+          2346.908835700056
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 17,
+      "slot": 3,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 4",
+      "to": "AV",
+      "start": 868.399,
+      "end": 918.3876681523798,
+      "p0": [
+        -4951.565873442808,
+        154.92411568848735,
+        2078.5015949321196
+      ],
+      "p1": [
+        3105.041247274944,
+        -1289.199184946861,
+        2402.0443340001048
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          868.399,
+          -4951.565873442808,
+          154.92411568848735,
+          2078.5015949321196
+        ],
+        [
+          918.3876681523798,
+          3105.041247274944,
+          -1289.199184946861,
+          2402.0443340001048
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 18,
+      "slot": 4,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 5",
+      "to": "AV",
+      "start": 868.859,
+      "end": 918.8292681523798,
+      "p0": [
+        -4945.883744546654,
+        173.5916111347645,
+        2079.1147450156423
+      ],
+      "p1": [
+        3179.2579549442335,
+        -1343.2797846084827,
+        2457.1548292199373
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          868.859,
+          -4945.883744546654,
+          173.5916111347645,
+          2079.1147450156423
+        ],
+        [
+          918.8292681523798,
+          3179.2579549442335,
+          -1343.2797846084827,
+          2457.1548292199373
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 19,
+      "slot": 5,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 3,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Hangar / burst",
+      "to": "BW0",
+      "start": 1097.7392922660324,
+      "end": 1101.291833336,
+      "p0": [
+        -4582.458979337205,
+        -152.6795387126816,
+        1999.440571998167
+      ],
+      "p1": [
+        -4579.155595876925,
+        -155.06856608060895,
+        1998.7273914280995
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1097.7392922660324,
+          -4582.458979337205,
+          -152.6795387126816,
+          1999.440571998167
+        ],
+        [
+          1101.291833336,
+          -4579.155595876925,
+          -155.06856608060895,
+          1998.7273914280995
+        ]
+      ],
+      "from": "AV",
+      "length": 2.985,
+      "id": 20,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 0,
+      "radius": 0.549239993095398,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "flight",
+      "name": "Drive / belt",
+      "to": "BW2",
+      "start": 1368.0,
+      "end": 1391.8177905308464,
+      "p0": [
+        -2683.7502999416056,
+        59.7349737972681,
+        2170.5474250634943
+      ],
+      "p1": [
+        -2812.9300343828604,
+        -195.7234723637067,
+        2054.6766554400356
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1368.0,
+          -2683.7502999416056,
+          59.7349737972681,
+          2170.5474250634943
+        ],
+        [
+          1391.8177905308464,
+          -2812.9300343828604,
+          -195.7234723637067,
+          2054.6766554400356
+        ]
+      ],
+      "from": "AV",
+      "length": 14.86,
+      "id": 21,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 2.7342400550842285,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "flight",
+      "name": "Drive / lift cell",
+      "to": "BW2",
+      "start": 1400.0989956958392,
+      "end": 1415.0653319283456,
+      "p0": [
+        -2428.2442208849006,
+        -200.6003485820919,
+        1710.8493854534336
+      ],
+      "p1": [
+        -2704.0945383266635,
+        -195.02573888221275,
+        1933.3885238053012
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1400.0989956958392,
+          -2428.2442208849006,
+          -200.6003485820919,
+          1710.8493854534336
+        ],
+        [
+          1415.0653319283456,
+          -2704.0945383266635,
+          -195.02573888221275,
+          1933.3885238053012
+        ]
+      ],
+      "from": "AV",
+      "length": 18.614,
+      "id": 22,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.424976110458374,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 1",
+      "to": "AV",
+      "start": 1501.0,
+      "end": 1507.0,
+      "p0": [
+        245.94392995475897,
+        -642.2557734784502,
+        1916.0174707721708
+      ],
+      "p1": [
+        441.3414081428807,
+        -747.9155914032867,
+        1971.5839078767024
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1501.0,
+          245.94392995475897,
+          -642.2557734784502,
+          1916.0174707721708
+        ],
+        [
+          1507.0,
+          441.3414081428807,
+          -747.9155914032867,
+          1971.5839078767024
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 23,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 2",
+      "to": "AV",
+      "start": 1508.0,
+      "end": 1514.0,
+      "p0": [
+        122.95167061118588,
+        -990.7412854185213,
+        1821.0741404554926
+      ],
+      "p1": [
+        593.09177557337,
+        -829.8361566550469,
+        1985.5971865618421
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1508.0,
+          122.95167061118588,
+          -990.7412854185213,
+          1821.0741404554926
+        ],
+        [
+          1514.0,
+          593.09177557337,
+          -829.8361566550469,
+          1985.5971865618421
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 24,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 3",
+      "to": "AV",
+      "start": 1514.0,
+      "end": 1520.0,
+      "p0": [
+        260.1506166135923,
+        -612.5881882182167,
+        1861.4235122997127
+      ],
+      "p1": [
+        630.6907091427463,
+        -794.824030551985,
+        1973.9166832141589
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1514.0,
+          260.1506166135923,
+          -612.5881882182167,
+          1861.4235122997127
+        ],
+        [
+          1520.0,
+          630.6907091427463,
+          -794.824030551985,
+          1973.9166832141589
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 25,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 4",
+      "to": "AV",
+      "start": 1522.0,
+      "end": 1529.0,
+      "p0": [
+        133.08429811157566,
+        -1007.2090912083155,
+        1775.8534485513126
+      ],
+      "p1": [
+        692.5848481007318,
+        -799.3372024416665,
+        1975.0452023317252
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1522.0,
+          133.08429811157566,
+          -1007.2090912083155,
+          1775.8534485513126
+        ],
+        [
+          1529.0,
+          692.5848481007318,
+          -799.3372024416665,
+          1975.0452023317252
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 26,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 5",
+      "to": "AV",
+      "start": 1532.0,
+      "end": 1539.0,
+      "p0": [
+        281.81491225156003,
+        -593.5588790508954,
+        1842.3031601552252
+      ],
+      "p1": [
+        810.5067025625307,
+        -780.0543589530295,
+        1972.7640600510026
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1532.0,
+          281.81491225156003,
+          -593.5588790508954,
+          1842.3031601552252
+        ],
+        [
+          1539.0,
+          810.5067025625307,
+          -780.0543589530295,
+          1972.7640600510026
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 27,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 6",
+      "to": "AV",
+      "start": 1540.0,
+      "end": 1547.0,
+      "p0": [
+        151.97396244023884,
+        -999.6904334061956,
+        1811.1773933074494
+      ],
+      "p1": [
+        859.1874412640939,
+        -846.0024986040713,
+        1987.6503319737612
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1540.0,
+          151.97396244023884,
+          -999.6904334061956,
+          1811.1773933074494
+        ],
+        [
+          1547.0,
+          859.1874412640939,
+          -846.0024986040713,
+          1987.6503319737612
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 28,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 7",
+      "to": "AV",
+      "start": 1544.0,
+      "end": 1550.0,
+      "p0": [
+        289.8503367344369,
+        -610.907809505216,
+        1895.229457425252
+      ],
+      "p1": [
+        751.2174837091777,
+        -737.2675050558507,
+        1970.539382605942
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1544.0,
+          289.8503367344369,
+          -610.907809505216,
+          1895.229457425252
+        ],
+        [
+          1550.0,
+          751.2174837091777,
+          -737.2675050558507,
+          1970.539382605942
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 29,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 8",
+      "to": "AV",
+      "start": 1547.0,
+      "end": 1554.0,
+      "p0": [
+        156.9215050465666,
+        -978.7713461621771,
+        1847.829835856689
+      ],
+      "p1": [
+        893.7403998318084,
+        -841.6041353468665,
+        1981.565991649322
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1547.0,
+          156.9215050465666,
+          -978.7713461621771,
+          1847.829835856689
+        ],
+        [
+          1554.0,
+          893.7403998318084,
+          -841.6041353468665,
+          1981.565991649322
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 30,
+      "slot": 2,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 9",
+      "to": "AV",
+      "start": 1550.0,
+      "end": 1557.0,
+      "p0": [
+        294.84327515832854,
+        -620.2614988400818,
+        1923.479433890881
+      ],
+      "p1": [
+        873.2006478409069,
+        -801.2694738570036,
+        1976.807907329282
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1550.0,
+          294.84327515832854,
+          -620.2614988400818,
+          1923.479433890881
+        ],
+        [
+          1557.0,
+          873.2006478409069,
+          -801.2694738570036,
+          1976.807907329282
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 31,
+      "slot": 3,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 3,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 10",
+      "to": "AV",
+      "start": 1553.0,
+      "end": 1561.0,
+      "p0": [
+        162.861809874085,
+        -966.7491793246546,
+        1874.466809525415
+      ],
+      "p1": [
+        981.9080366521207,
+        -860.9367303115597,
+        2009.6886514973721
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1553.0,
+          162.861809874085,
+          -966.7491793246546,
+          1874.466809525415
+        ],
+        [
+          1561.0,
+          981.9080366521207,
+          -860.9367303115597,
+          2009.6886514973721
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 32,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 11",
+      "to": "AV",
+      "start": 1556.0,
+      "end": 1564.0,
+      "p0": [
+        297.4007313654007,
+        -638.1472740115968,
+        1946.8357797144813
+      ],
+      "p1": [
+        807.5628707281223,
+        -746.9200366356508,
+        1971.3662713119286
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1556.0,
+          297.4007313654007,
+          -638.1472740115968,
+          1946.8357797144813
+        ],
+        [
+          1564.0,
+          807.5628707281223,
+          -746.9200366356508,
+          1971.3662713119286
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 33,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 1",
+      "to": "AV",
+      "start": 1568.896,
+      "end": 1577.0,
+      "p0": [
+        480.27980409535365,
+        -1178.9218465811953,
+        2219.453869265876
+      ],
+      "p1": [
+        970.661694192607,
+        -775.6841377946074,
+        2136.5573344766526
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1568.896,
+          480.27980409535365,
+          -1178.9218465811953,
+          2219.453869265876
+        ],
+        [
+          1577.0,
+          970.661694192607,
+          -775.6841377946074,
+          2136.5573344766526
+        ]
+      ],
+      "from": "JET_T",
+      "length": 3.8,
+      "id": 34,
+      "slot": 1,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.6991999745368958,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 2",
+      "to": "AV",
+      "start": 1570.896,
+      "end": 1580.0,
+      "p0": [
+        499.4148731143184,
+        -1170.7068880434335,
+        2216.105730800247
+      ],
+      "p1": [
+        899.054325012029,
+        -790.7241427958679,
+        2121.5343884565527
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1570.896,
+          499.4148731143184,
+          -1170.7068880434335,
+          2216.105730800247
+        ],
+        [
+          1580.0,
+          899.054325012029,
+          -790.7241427958679,
+          2121.5343884565527
+        ]
+      ],
+      "from": "JET_T",
+      "length": 4.061999999999999,
+      "id": 35,
+      "slot": 0,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.7474079728126526,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 3",
+      "to": "AV",
+      "start": 1573.896,
+      "end": 1583.0,
+      "p0": [
+        523.7315797795555,
+        -1151.7410472197291,
+        2217.360992859066
+      ],
+      "p1": [
+        981.1546214218357,
+        -783.5220183388199,
+        2179.4065812258204
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1573.896,
+          523.7315797795555,
+          -1151.7410472197291,
+          2217.360992859066
+        ],
+        [
+          1583.0,
+          981.1546214218357,
+          -783.5220183388199,
+          2179.4065812258204
+        ]
+      ],
+      "from": "JET_T",
+      "length": 4.324,
+      "id": 36,
+      "slot": 2,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.7956159710884094,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S4 1",
+      "to": "AV",
+      "start": 1656.42,
+      "end": 1663.1796542022864,
+      "p0": [
+        -1368.3793869615,
+        -181.9088356238728,
+        2026.8464978518005
+      ],
+      "p1": [
+        -819.9569493794214,
+        -451.5056889071325,
+        2083.018423346056
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1656.42,
+          -1368.3793869615,
+          -181.9088356238728,
+          2026.8464978518005
+        ],
+        [
+          1663.1796542022864,
+          -819.9569493794214,
+          -451.5056889071325,
+          2083.018423346056
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 37,
+      "slot": 0,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S4 2",
+      "to": "AV",
+      "start": 1658.43,
+      "end": 1664.1766542022865,
+      "p0": [
+        -1365.702775151809,
+        -196.2491075615054,
+        2026.7410714901735
+      ],
+      "p1": [
+        -823.8181701034831,
+        -436.9877055352081,
+        2083.3562698103224
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1658.43,
+          -1365.702775151809,
+          -196.2491075615054,
+          2026.7410714901735
+        ],
+        [
+          1664.1766542022865,
+          -823.8181701034831,
+          -436.9877055352081,
+          2083.3562698103224
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 38,
+      "slot": 1,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 23 B 1",
+      "to": "BW2",
+      "start": 1673.18,
+      "end": 1683.933,
+      "p0": [
+        -451.7983116688574,
+        -516.9880219941209,
+        2259.3023133840584
+      ],
+      "p1": [
+        -1277.775078059046,
+        -213.69253880900553,
+        1970.0710176674067
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1673.18,
+          -451.7983116688574,
+          -516.9880219941209,
+          2259.3023133840584
+        ],
+        [
+          1683.933,
+          -1277.775078059046,
+          -213.69253880900553,
+          1970.0710176674067
+        ]
+      ],
+      "from": "AV",
+      "gun": "23 B",
+      "barrel": 1,
+      "length": 28.32,
+      "id": 39,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 4.575689315795898,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 35.04978015899658
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 23 B 2",
+      "to": "BW2",
+      "start": 1675.33,
+      "end": 1685.124,
+      "p0": [
+        -453.003227514699,
+        -486.29376809984655,
+        2258.592163283628
+      ],
+      "p1": [
+        -1272.0197115868355,
+        -237.41620412378234,
+        1970.5285123367064
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1675.33,
+          -453.003227514699,
+          -486.29376809984655,
+          2258.592163283628
+        ],
+        [
+          1685.124,
+          -1272.0197115868355,
+          -237.41620412378234,
+          1970.5285123367064
+        ]
+      ],
+      "from": "AV",
+      "gun": "23 B",
+      "barrel": -1,
+      "length": 28.32,
+      "id": 40,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 4.575689315795898,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 35.04978015899658
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 P4 1",
+      "to": "AV",
+      "start": 1682.07,
+      "end": 1691.7919883804889,
+      "p0": [
+        -1254.196347100355,
+        115.39246273015489,
+        1980.4601566858937
+      ],
+      "p1": [
+        -578.5505642265966,
+        -385.5763740651944,
+        2068.5911596957008
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1682.07,
+          -1254.196347100355,
+          115.39246273015489,
+          1980.4601566858937
+        ],
+        [
+          1691.7919883804889,
+          -578.5505642265966,
+          -385.5763740651944,
+          2068.5911596957008
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 41,
+      "slot": 2,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 P4 2",
+      "to": "AV",
+      "start": 1684.6,
+      "end": 1693.3889883804889,
+      "p0": [
+        -1252.4151184854986,
+        101.13080411121994,
+        1979.8094378240753
+      ],
+      "p1": [
+        -585.9605245709823,
+        -370.60786036815364,
+        2068.9970511886067
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1684.6,
+          -1252.4151184854986,
+          101.13080411121994,
+          1979.8094378240753
+        ],
+        [
+          1693.3889883804889,
+          -585.9605245709823,
+          -370.60786036815364,
+          2068.9970511886067
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 42,
+      "slot": 3,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "S2 / gunhouse",
+      "to": "BW0",
+      "start": 1706.74,
+      "end": 1724.0,
+      "p0": [
+        -292.87505027697,
+        -472.7433438280187,
+        2303.517902127014
+      ],
+      "p1": [
+        -1966.6938199085112,
+        -168.01513035427485,
+        2032.9059009492369
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1706.74,
+          -292.87505027697,
+          -472.7433438280187,
+          2303.517902127014
+        ],
+        [
+          1724.0,
+          -1966.6938199085112,
+          -168.01513035427485,
+          2032.9059009492369
+        ]
+      ],
+      "from": "AV",
+      "gun": "24 C",
+      "barrel": 1,
+      "length": 28.32,
+      "id": 43,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 0,
+      "radius": 4.447929382324219,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 34.071139068603514
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S2 1",
+      "to": "AV",
+      "start": 1707.61,
+      "end": 1719.3109217624603,
+      "p0": [
+        -1993.9698908324053,
+        -163.29450284228366,
+        2054.330289206781
+      ],
+      "p1": [
+        -1119.6623918454727,
+        -424.7986014167575,
+        2144.660816049526
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1707.61,
+          -1993.9698908324053,
+          -163.29450284228366,
+          2054.330289206781
+        ],
+        [
+          1719.3109217624603,
+          -1119.6623918454727,
+          -424.7986014167575,
+          2144.660816049526
+        ]
+      ],
+      "from": "BW0",
+      "gun": "50 S2",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 44,
+      "slot": 1,
+      "from_index": 0,
+      "to_index": 5,
+      "radius": 1.444313883781433,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 11.063444349765778
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S2 2",
+      "to": "AV",
+      "start": 1709.92,
+      "end": 1721.0579217624604,
+      "p0": [
+        -1986.9947162500066,
+        -178.3780248213049,
+        2054.585078134673
+      ],
+      "p1": [
+        -1128.7374763214166,
+        -411.46570655093177,
+        2144.1624269706845
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1709.92,
+          -1986.9947162500066,
+          -178.3780248213049,
+          2054.585078134673
+        ],
+        [
+          1721.0579217624604,
+          -1128.7374763214166,
+          -411.46570655093177,
+          2144.1624269706845
+        ]
+      ],
+      "from": "BW0",
+      "gun": "50 S2",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 45,
+      "slot": 2,
+      "from_index": 0,
+      "to_index": 5,
+      "radius": 1.444313883781433,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 11.063444349765778
+    }
+  ],
+  "impacts": [
+    {
+      "kind": "hit",
+      "name": "Scar / glancing",
+      "to": "BW2",
+      "frame": 462.0,
+      "p": [
+        -7076.557858372912,
+        -173.62404446687896,
+        1331.9022647050074
+      ],
+      "local": [
+        568.6099999999998,
+        -251.69,
+        3.7169999999999703
+      ],
+      "id": 0,
+      "slot": 0,
+      "to_index": 2,
+      "t": -60.848333333333336,
+      "direction": [
+        -0.996072247070059,
+        0.05908941971871155,
+        -0.06594330211711764
+      ],
+      "radius": 7.6,
+      "life": 0.68,
+      "type": 1
+    },
+    {
+      "kind": "hit",
+      "name": "Picket / aft cut",
+      "to": "PK_A",
+      "frame": 559.6239055119406,
+      "p": [
+        -3459.268713257855,
+        -1499.545641783517,
+        1817.6569548965274
+      ],
+      "local": [
+        -23.92554473876966,
+        11.34751701354988,
+        6.4984197616577974
+      ],
+      "id": 6,
+      "slot": 0,
+      "to_index": 12,
+      "t": -56.780670603669144,
+      "direction": [
+        0.9559241063130641,
+        0.2927975937987769,
+        0.02187857479856044
+      ],
+      "radius": 9.0,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Snipe / internal detonation",
+      "to": "SN_A1",
+      "frame": 680.866,
+      "p": [
+        2433.0164248514557,
+        -849.1668019870514,
+        2108.023485400003
+      ],
+      "local": [
+        16.169999999999956,
+        -1.0658141036401503e-14,
+        -0.17999999999983632
+      ],
+      "id": 13,
+      "slot": 0,
+      "to_index": 16,
+      "t": -51.95625,
+      "direction": [
+        -0.9047035708846599,
+        0.4257165600262204,
+        -0.016639090960342252
+      ],
+      "radius": 57.0,
+      "life": 2.34,
+      "type": 2
+    },
+    {
+      "kind": "hit",
+      "name": "Anvil / forward pit",
+      "to": "AV",
+      "frame": 900.1476681523798,
+      "p": [
+        2622.8676267779906,
+        -853.5625387775297,
+        2084.4177929714983
+      ],
+      "local": [
+        414.290802001953,
+        57.63843536376948,
+        68.78713989257794
+      ],
+      "id": 14,
+      "slot": 0,
+      "to_index": 5,
+      "t": -43.05051382698417,
+      "direction": [
+        0.996253492789402,
+        -0.08644193418618691,
+        0.002601945246860653
+      ],
+      "radius": 74.0,
+      "life": 2.7,
+      "type": 3
+    },
+    {
+      "kind": "hit",
+      "name": "Hangar / burst",
+      "to": "BW0",
+      "frame": 1101.291833336,
+      "p": [
+        -4579.155595876925,
+        -155.06856608060895,
+        1998.7273914280995
+      ],
+      "local": [
+        -106.152809143066,
+        -168.15393066406256,
+        -12.186503410339277
+      ],
+      "id": 20,
+      "slot": 0,
+      "to_index": 0,
+      "t": -34.7584694444,
+      "direction": [
+        0.7981790616146249,
+        -0.5772480384527225,
+        -0.17232204647833385
+      ],
+      "radius": 21.5,
+      "life": 1.31,
+      "type": 4
+    },
+    {
+      "kind": "hit",
+      "name": "Drive / belt",
+      "to": "BW2",
+      "frame": 1391.8177905308464,
+      "p": [
+        -2812.9300343828604,
+        -195.7234723637067,
+        2054.6766554400356
+      ],
+      "local": [
+        387.5208129882814,
+        -203.53930664062497,
+        51.42300415039041
+      ],
+      "id": 21,
+      "slot": 0,
+      "to_index": 2,
+      "t": -25.774583333333336,
+      "direction": [
+        -0.41829522059274776,
+        -0.8271966771829784,
+        -0.3751996344437238
+      ],
+      "radius": 83.0,
+      "life": 2.23,
+      "type": 5
+    },
+    {
+      "kind": "hit",
+      "name": "Drive / lift cell",
+      "to": "BW2",
+      "frame": 1415.0653319283456,
+      "p": [
+        -2704.0945383266635,
+        -195.02573888221275,
+        1933.3885238053012
+      ],
+      "local": [
+        425.8999938964844,
+        -204.13000488281259,
+        -69.68000030517572
+      ],
+      "id": 22,
+      "slot": 1,
+      "to_index": 2,
+      "t": -25.223333333333336,
+      "direction": [
+        -0.7782075727251159,
+        0.015726657571632895,
+        0.6278101990210961
+      ],
+      "radius": 83.0,
+      "life": 2.23,
+      "type": 5
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 1",
+      "to": "AV",
+      "frame": 1507.0,
+      "p": [
+        441.3414081428807,
+        -747.9155914032867,
+        1971.5839078767024
+      ],
+      "local": [
+        173.99999999999997,
+        61.0,
+        -81.58000183105479
+      ],
+      "id": 23,
+      "slot": 0,
+      "to_index": 5,
+      "t": -22.39,
+      "direction": [
+        0.8533389486577747,
+        -0.4614370603931005,
+        0.24266948304106536
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 2",
+      "to": "AV",
+      "frame": 1514.0,
+      "p": [
+        593.09177557337,
+        -829.8361566550469,
+        1985.5971865618421
+      ],
+      "local": [
+        -12.714141845703114,
+        134.57543945312509,
+        -69.31732177734382
+      ],
+      "id": 24,
+      "slot": 1,
+      "to_index": 5,
+      "t": -22.098333333333333,
+      "direction": [
+        0.8981728740436017,
+        0.30739905067547935,
+        0.3143108524630841
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 3",
+      "to": "AV",
+      "frame": 1520.0,
+      "p": [
+        630.6907091427463,
+        -794.824030551985,
+        1973.9166832141589
+      ],
+      "local": [
+        -74.56790161132815,
+        97.72313690185548,
+        -81.58000183105476
+      ],
+      "id": 25,
+      "slot": 2,
+      "to_index": 5,
+      "t": -21.848333333333333,
+      "direction": [
+        0.8657937836041693,
+        -0.4258072543932127,
+        0.2628484475481847
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 4",
+      "to": "AV",
+      "frame": 1529.0,
+      "p": [
+        692.5848481007318,
+        -799.3372024416665,
+        1975.0452023317252
+      ],
+      "local": [
+        -176.53903198242196,
+        99.19065856933591,
+        -81.58001708984386
+      ],
+      "id": 26,
+      "slot": 3,
+      "to_index": 5,
+      "t": -21.473333333333333,
+      "direction": [
+        0.8891845190114833,
+        0.33035975645164917,
+        0.31656487876503936
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 5",
+      "to": "AV",
+      "frame": 1539.0,
+      "p": [
+        810.5067025625307,
+        -780.0543589530295,
+        1972.7640600510026
+      ],
+      "local": [
+        -337.9680786132813,
+        73.4432601928711,
+        -84.46047973632815
+      ],
+      "id": 27,
+      "slot": 0,
+      "to_index": 5,
+      "t": -21.056666666666665,
+      "direction": [
+        0.9185051827837091,
+        -0.3240017492140178,
+        0.22665192632254813
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 6",
+      "to": "AV",
+      "frame": 1547.0,
+      "p": [
+        859.1874412640939,
+        -846.0024986040713,
+        1987.6503319737612
+      ],
+      "local": [
+        -426.9905090332032,
+        136.87898254394537,
+        -70.73248291015616
+      ],
+      "id": 28,
+      "slot": 1,
+      "to_index": 5,
+      "t": -20.723333333333333,
+      "direction": [
+        0.9493751311395181,
+        0.2063132386842834,
+        0.23690020666395517
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 7",
+      "to": "AV",
+      "frame": 1550.0,
+      "p": [
+        751.2174837091777,
+        -737.2675050558507,
+        1970.539382605942
+      ],
+      "local": [
+        -326.1370849609375,
+        35.23199081420905,
+        -87.34880828857433
+      ],
+      "id": 29,
+      "slot": 2,
+      "to_index": 5,
+      "t": -20.598333333333333,
+      "direction": [
+        0.9527459095288671,
+        -0.2609390023858185,
+        0.15551870919572805
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 8",
+      "to": "AV",
+      "frame": 1554.0,
+      "p": [
+        893.7403998318084,
+        -841.6041353468665,
+        1981.565991649322
+      ],
+      "local": [
+        -493.4055175781251,
+        130.6131286621094,
+        -77.02986145019541
+      ],
+      "id": 30,
+      "slot": 3,
+      "to_index": 5,
+      "t": -20.431666666666665,
+      "direction": [
+        0.9678224882283321,
+        0.18017115496652308,
+        0.1756644135775636
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 9",
+      "to": "AV",
+      "frame": 1557.0,
+      "p": [
+        873.2006478409069,
+        -801.2694738570036,
+        1976.807907329282
+      ],
+      "local": [
+        -484.19329833984375,
+        91.81144714355467,
+        -81.58000183105476
+      ],
+      "id": 31,
+      "slot": 4,
+      "to_index": 5,
+      "t": -20.306666666666665,
+      "direction": [
+        0.950678697925078,
+        -0.29753303775654594,
+        0.08765902551842471
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 10",
+      "to": "AV",
+      "frame": 1561.0,
+      "p": [
+        981.9080366521207,
+        -860.9367303115597,
+        2009.6886514973721
+      ],
+      "local": [
+        -614.9811401367189,
+        144.8186340332031,
+        -48.83674621582029
+      ],
+      "id": 32,
+      "slot": 5,
+      "to_index": 5,
+      "t": -20.14,
+      "direction": [
+        0.978725237588339,
+        0.12644135448561292,
+        0.16158432220822916
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 11",
+      "to": "AV",
+      "frame": 1564.0,
+      "p": [
+        807.5628707281223,
+        -746.9200366356508,
+        1971.3662713119286
+      ],
+      "local": [
+        -447.6876220703125,
+        42.32486343383788,
+        -87.13103485107432
+      ],
+      "id": 33,
+      "slot": 0,
+      "to_index": 5,
+      "t": -20.015,
+      "direction": [
+        0.9769373582174069,
+        -0.2082949069813262,
+        0.04697477881624155
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 1",
+      "to": "AV",
+      "frame": 1577.0,
+      "p": [
+        970.661694192607,
+        -775.6841377946074,
+        2136.5573344766526
+      ],
+      "local": [
+        -672.0000000000002,
+        63.000000000000064,
+        79.00000000000018
+      ],
+      "id": 34,
+      "slot": 1,
+      "to_index": 5,
+      "t": -19.473333333333333,
+      "direction": [
+        0.765897459024926,
+        0.6297922961254366,
+        -0.12947102378606642
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 2",
+      "to": "AV",
+      "frame": 1580.0,
+      "p": [
+        899.054325012029,
+        -790.7241427958679,
+        2121.5343884565527
+      ],
+      "local": [
+        -616.0000000000003,
+        82.99999999999997,
+        62.999999999999964
+      ],
+      "id": 35,
+      "slot": 2,
+      "to_index": 5,
+      "t": -19.348333333333333,
+      "direction": [
+        0.7142772698891124,
+        0.6791447555830163,
+        -0.16902775714018398
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 3",
+      "to": "AV",
+      "frame": 1583.0,
+      "p": [
+        981.1546214218357,
+        -783.5220183388199,
+        2179.4065812258204
+      ],
+      "local": [
+        -711.0000000000002,
+        71.00000000000006,
+        121.99999999999991
+      ],
+      "id": 36,
+      "slot": 3,
+      "to_index": 5,
+      "t": -19.223333333333333,
+      "direction": [
+        0.7773486579305527,
+        0.6257545900997945,
+        -0.0645000541287118
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S4 1",
+      "to": "AV",
+      "frame": 1663.1796542022864,
+      "p": [
+        -819.9569493794214,
+        -451.5056889071325,
+        2083.018423346056
+      ],
+      "local": [
+        706.1173706054689,
+        -79.86520446777351,
+        -18.861442565918072
+      ],
+      "id": 37,
+      "slot": 0,
+      "to_index": 5,
+      "t": -15.882514408238066,
+      "direction": [
+        0.8936597971840463,
+        -0.4393107442663977,
+        0.09153270928511348
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S4 2",
+      "to": "AV",
+      "frame": 1664.1766542022865,
+      "p": [
+        -823.8181701034831,
+        -436.9877055352081,
+        2083.3562698103224
+      ],
+      "local": [
+        706.1173706054688,
+        -93.08520446777342,
+        -18.861442565917987
+      ],
+      "id": 38,
+      "slot": 1,
+      "to_index": 5,
+      "t": -15.840972741571395,
+      "direction": [
+        0.9097361424450645,
+        -0.4041609623486131,
+        0.09504771245335769
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 23 B 1",
+      "to": "BW2",
+      "frame": 1683.933,
+      "p": [
+        -1277.775078059046,
+        -213.69253880900553,
+        1970.0710176674067
+      ],
+      "local": [
+        695.7744140624999,
+        -221.64080993652334,
+        59.46223449707023
+      ],
+      "id": 39,
+      "slot": 2,
+      "to_index": 2,
+      "t": -15.017791666666668,
+      "direction": [
+        -0.8917732284437596,
+        0.3274556903028321,
+        -0.3122711640854623
+      ],
+      "radius": 35.9664,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 23 B 2",
+      "to": "BW2",
+      "frame": 1685.124,
+      "p": [
+        -1272.0197115868355,
+        -237.41620412378234,
+        1970.5285123367064
+      ],
+      "local": [
+        695.7744140624999,
+        -245.30080993652345,
+        59.462234497070256
+      ],
+      "id": 40,
+      "slot": 3,
+      "to_index": 2,
+      "t": -14.968166666666665,
+      "direction": [
+        -0.9068283583146486,
+        0.27556128252711115,
+        -0.31894875470578815
+      ],
+      "radius": 35.9664,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 P4 1",
+      "to": "AV",
+      "frame": 1691.7919883804889,
+      "p": [
+        -578.5505642265966,
+        -385.5763740651944,
+        2068.5911596957008
+      ],
+      "local": [
+        317.25744628906244,
+        -149.17186035156251,
+        -37.92478942871115
+      ],
+      "id": 41,
+      "slot": 0,
+      "to_index": 5,
+      "t": -14.69033381747963,
+      "direction": [
+        0.7989046934547477,
+        -0.5923612122435916,
+        0.10420885281624681
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 P4 2",
+      "to": "AV",
+      "frame": 1693.3889883804889,
+      "p": [
+        -585.9605245709823,
+        -370.60786036815364,
+        2068.9970511886067
+      ],
+      "local": [
+        317.25744628906256,
+        -162.39186035156254,
+        -37.924789428711165
+      ],
+      "id": 42,
+      "slot": 1,
+      "to_index": 5,
+      "t": -14.623792150812964,
+      "direction": [
+        0.8113909687049233,
+        -0.5743294373578608,
+        0.10858357743364803
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "S2 / gunhouse",
+      "to": "BW0",
+      "frame": 1724.0,
+      "p": [
+        -1966.6938199085112,
+        -168.01513035427485,
+        2032.9059009492369
+      ],
+      "local": [
+        -194.91350000000006,
+        -179.01740000000004,
+        83.02549999999991
+      ],
+      "id": 43,
+      "slot": 0,
+      "to_index": 0,
+      "t": -13.348333333333333,
+      "direction": [
+        -0.9716147250633477,
+        0.17688797898861694,
+        -0.15708427333567748
+      ],
+      "radius": 74.0,
+      "life": 2.7,
+      "type": 3
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S2 1",
+      "to": "AV",
+      "frame": 1719.3109217624603,
+      "p": [
+        -1119.6623918454727,
+        -424.7986014167575,
+        2144.660816049526
+      ],
+      "local": [
+        698.1489257812498,
+        -51.06363357543946,
+        12.586820602417035
+      ],
+      "id": 44,
+      "slot": 1,
+      "to_index": 5,
+      "t": -13.54371159323082,
+      "direction": [
+        0.953404403267509,
+        -0.2851618673547833,
+        0.09850255446869319
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S2 2",
+      "to": "AV",
+      "frame": 1721.0579217624604,
+      "p": [
+        -1128.7374763214166,
+        -411.46570655093177,
+        2144.1624269706845
+      ],
+      "local": [
+        698.1489257812502,
+        -64.28363357543947,
+        12.586820602417014
+      ],
+      "id": 45,
+      "slot": 2,
+      "to_index": 5,
+      "t": -13.470919926564148,
+      "direction": [
+        0.9601854138820713,
+        -0.2607695941731827,
+        0.10021571594749462
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    }
+  ],
+  "cameras": [
+    {
+      "name": "A   Begleitfahrt",
+      "file": "camera.bin"
+    },
+    {
+      "name": "B   Totale",
+      "file": "cameraB.bin"
+    }
+  ],
+  "na": 28,
+  "names": [
+    "BW0",
+    "BW1",
+    "BW2",
+    "BW3",
+    "BW4",
+    "AV",
+    "BUOY",
+    "BUOY_IN",
+    "SN_B",
+    "JET_H",
+    "SN_C",
+    "SN_D",
+    "PK_A",
+    "PK_B",
+    "SN_A0",
+    "SN_A2",
+    "SN_A1",
+    "JET_A",
+    "JET_B",
+    "JET_C",
+    "JET_F0",
+    "JET_F1",
+    "JET_D",
+    "JET_G",
+    "JET_R",
+    "JET_E",
+    "JET_T",
+    "JET_W"
+  ],
+  "actor_index": {
+    "BW0": 0,
+    "BW1": 1,
+    "BW2": 2,
+    "BW3": 3,
+    "BW4": 4,
+    "AV": 5,
+    "BUOY": 6,
+    "BUOY_IN": 7,
+    "SN_B": 8,
+    "JET_H": 9,
+    "SN_C": 10,
+    "SN_D": 11,
+    "PK_A": 12,
+    "PK_B": 13,
+    "SN_A0": 14,
+    "SN_A2": 15,
+    "SN_A1": 16,
+    "JET_A": 17,
+    "JET_B": 18,
+    "JET_C": 19,
+    "JET_F0": 20,
+    "JET_F1": 21,
+    "JET_D": 22,
+    "JET_G": 23,
+    "JET_R": 24,
+    "JET_E": 25,
+    "JET_T": 26,
+    "JET_W": 27
+  },
+  "actors": {
+    "BW0": {
+      "kind": "BW",
+      "side": "white",
+      "pivot": [
+        -82.0,
+        0.0,
+        -12.0
+      ],
+      "geometry": "fracture_map.classify",
+      "part": 0
+    },
+    "BW1": {
+      "kind": "BW",
+      "side": "white",
+      "pivot": [
+        568.0,
+        117.0,
+        -8.0
+      ],
+      "geometry": "fracture_map.classify",
+      "part": 1
+    },
+    "BW2": {
+      "kind": "BW",
+      "side": "white",
+      "pivot": [
+        624.0,
+        -158.0,
+        -3.0
+      ],
+      "geometry": "fracture_map.classify",
+      "part": 2
+    },
+    "BW3": {
+      "kind": "BW",
+      "side": "white",
+      "pivot": [
+        -719.0,
+        119.0,
+        -23.0
+      ],
+      "geometry": "fracture_map.classify",
+      "part": 3
+    },
+    "BW4": {
+      "kind": "BW",
+      "side": "white",
+      "pivot": [
+        -676.0,
+        -159.0,
+        -24.0
+      ],
+      "geometry": "fracture_map.classify",
+      "part": 4
+    },
+    "AV": {
+      "kind": "AV",
+      "side": "dark"
+    },
+    "BUOY": {
+      "kind": "BUOY",
+      "side": "sea",
+      "anchorage": "impact"
+    },
+    "BUOY_IN": {
+      "kind": "BUOY",
+      "side": "sea",
+      "anchorage": "upstream"
+    },
+    "SN_B": {
+      "kind": "SN",
+      "side": "white"
+    },
+    "JET_H": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "SN_C": {
+      "kind": "SN",
+      "side": "white"
+    },
+    "SN_D": {
+      "kind": "SN",
+      "side": "white"
+    },
+    "PK_A": {
+      "kind": "PK",
+      "side": "dark"
+    },
+    "PK_B": {
+      "kind": "PK",
+      "side": "dark"
+    },
+    "SN_A0": {
+      "kind": "SN",
+      "side": "white",
+      "pivot": [
+        -43.81,
+        -0.15,
+        1.79
+      ]
+    },
+    "SN_A2": {
+      "kind": "SN",
+      "side": "white",
+      "pivot": [
+        54.37,
+        0.0,
+        -0.17
+      ]
+    },
+    "SN_A1": {
+      "kind": "SN",
+      "side": "white",
+      "pivot": [
+        10.4,
+        0.0,
+        0.0
+      ]
+    },
+    "JET_A": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_B": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_C": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_F0": {
+      "kind": "JET",
+      "side": "white",
+      "lane": [
+        -127.45,
+        -125.0,
+        -19.8
+      ],
+      "part": 0
+    },
+    "JET_F1": {
+      "kind": "JET",
+      "side": "white",
+      "lane": [
+        -127.45,
+        -125.0,
+        -19.8
+      ],
+      "part": 1
+    },
+    "JET_D": {
+      "kind": "JET",
+      "side": "white",
+      "lane": [
+        -151.25,
+        -165.0,
+        -19.8
+      ]
+    },
+    "JET_G": {
+      "kind": "JET",
+      "side": "white",
+      "lane": [
+        -175.05,
+        -204.0,
+        -19.8
+      ]
+    },
+    "JET_R": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_E": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_T": {
+      "kind": "JET",
+      "side": "white"
+    },
+    "JET_W": {
+      "kind": "JET",
+      "side": "white"
+    }
+  },
+  "states": {
+    "BW0": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        1101.291833336,
+        "hangar fire"
+      ],
+      [
+        1415.0653319283456,
+        "lift loss"
+      ],
+      [
+        1724.0,
+        "gun disabled"
+      ],
+      [
+        1795.0,
+        "power failure"
+      ],
+      [
+        1861.0,
+        "falling"
+      ],
+      [
+        2088.0,
+        "sinking"
+      ]
+    ],
+    "BW1": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        1795.0,
+        "power failure"
+      ],
+      [
+        1861.0,
+        "falling"
+      ],
+      [
+        1907.0,
+        "separated"
+      ],
+      [
+        2059.0,
+        "sinking"
+      ]
+    ],
+    "BW2": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        462.0,
+        "scored"
+      ],
+      [
+        1415.0653319283456,
+        "lift loss"
+      ],
+      [
+        1795.0,
+        "power failure"
+      ],
+      [
+        1861.0,
+        "falling"
+      ],
+      [
+        1905.0,
+        "separated"
+      ],
+      [
+        2054.0,
+        "sinking"
+      ]
+    ],
+    "BW3": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        1795.0,
+        "power failure"
+      ],
+      [
+        1861.0,
+        "falling"
+      ],
+      [
+        1969.0,
+        "separated"
+      ],
+      [
+        2183.0,
+        "sinking"
+      ]
+    ],
+    "BW4": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        1795.0,
+        "power failure"
+      ],
+      [
+        1861.0,
+        "falling"
+      ],
+      [
+        1938.0,
+        "separated"
+      ],
+      [
+        2104.0,
+        "sinking"
+      ]
+    ],
+    "AV": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        900.1476681523798,
+        "bow gun disabled"
+      ],
+      [
+        1507.0,
+        "keel damage"
+      ],
+      [
+        1577.0,
+        "tower hit"
+      ]
+    ],
+    "BUOY": [
+      [
+        0.0,
+        "anchored"
+      ]
+    ],
+    "BUOY_IN": [
+      [
+        0.0,
+        "anchored"
+      ]
+    ],
+    "SN_B": [
+      [
+        0.0,
+        "cruising"
+      ]
+    ],
+    "JET_H": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "SN_C": [
+      [
+        0.0,
+        "cruising"
+      ]
+    ],
+    "SN_D": [
+      [
+        0.0,
+        "cruising"
+      ]
+    ],
+    "PK_A": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        559.6239055119406,
+        "aft damage"
+      ]
+    ],
+    "PK_B": [
+      [
+        0.0,
+        "cruising"
+      ]
+    ],
+    "SN_A0": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        672.0,
+        "penetrated"
+      ],
+      [
+        680.866,
+        "breaking up"
+      ],
+      [
+        715.0,
+        "falling"
+      ],
+      [
+        1268.0,
+        "sinking"
+      ]
+    ],
+    "SN_A2": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        672.0,
+        "penetrated"
+      ],
+      [
+        680.866,
+        "breaking up"
+      ],
+      [
+        715.0,
+        "falling"
+      ],
+      [
+        1259.0,
+        "sinking"
+      ]
+    ],
+    "SN_A1": [
+      [
+        0.0,
+        "cruising"
+      ],
+      [
+        672.0,
+        "penetrated"
+      ],
+      [
+        680.866,
+        "breaking up"
+      ],
+      [
+        687.0,
+        "shed"
+      ]
+    ],
+    "JET_A": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "JET_B": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "JET_C": [
+      [
+        0.0,
+        "flying"
+      ],
+      [
+        792.91667,
+        "grazed"
+      ]
+    ],
+    "JET_F0": [
+      [
+        0.0,
+        "in hangar"
+      ],
+      [
+        1058.0,
+        "catapult"
+      ],
+      [
+        1139.0,
+        "torn"
+      ]
+    ],
+    "JET_F1": [
+      [
+        0.0,
+        "in hangar"
+      ],
+      [
+        1058.0,
+        "catapult"
+      ],
+      [
+        1139.0,
+        "torn"
+      ]
+    ],
+    "JET_D": [
+      [
+        0.0,
+        "in hangar"
+      ],
+      [
+        1027.0,
+        "catapult"
+      ],
+      [
+        1091.0,
+        "flying"
+      ]
+    ],
+    "JET_G": [
+      [
+        0.0,
+        "in hangar"
+      ],
+      [
+        1005.0,
+        "catapult"
+      ],
+      [
+        1048.0,
+        "flying"
+      ]
+    ],
+    "JET_R": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "JET_E": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "JET_T": [
+      [
+        0.0,
+        "flying"
+      ]
+    ],
+    "JET_W": [
+      [
+        0.0,
+        "flying"
+      ],
+      [
+        2371.0,
+        "climbing"
+      ],
+      [
+        2461.0,
+        "turning"
+      ]
+    ]
+  },
+  "origin": "Metres. White bow +X, port +Y, sea z=0. Apply actor quaternion.wxyz to uncentred rest points, then add p.",
+  "time": "0-based global frame = Blender image minus 1. t is continuous scene time, plate_t native insert exposure. t=0 is nominal bow immersion.",
+  "chapters": [
+    {
+      "name": "eclipse",
+      "label": "Schatten",
+      "first": 0,
+      "last": 95,
+      "camera_first": 1,
+      "camera_last": 96
+    },
+    {
+      "name": "underwing",
+      "label": "Unter der Tragfläche",
+      "first": 96,
+      "last": 161,
+      "camera_first": 1,
+      "camera_last": 66
+    },
+    {
+      "name": "passage",
+      "label": "Annäherung",
+      "first": 162,
+      "last": 247,
+      "camera_first": 1,
+      "camera_last": 86
+    },
+    {
+      "name": "siege",
+      "label": "Aufklärung",
+      "first": 248,
+      "last": 308,
+      "camera_first": 1,
+      "camera_last": 61
+    },
+    {
+      "name": "junction",
+      "label": "Kreuzung",
+      "first": 309,
+      "last": 383,
+      "camera_first": 1,
+      "camera_last": 75
+    },
+    {
+      "name": "anvil",
+      "label": "Anvil",
+      "first": 384,
+      "last": 443,
+      "camera_first": 1,
+      "camera_last": 60
+    },
+    {
+      "name": "curtain",
+      "label": "Streifschuss",
+      "first": 444,
+      "last": 527,
+      "camera_first": 1,
+      "camera_last": 84
+    },
+    {
+      "name": "screen",
+      "label": "Vorhut",
+      "first": 528,
+      "last": 597,
+      "camera_first": 1,
+      "camera_last": 70
+    },
+    {
+      "name": "chase",
+      "label": "Verfolgung",
+      "first": 598,
+      "last": 671,
+      "camera_first": 1,
+      "camera_last": 74
+    },
+    {
+      "name": "split",
+      "label": "Treffer",
+      "first": 672,
+      "last": 685,
+      "camera_first": 10,
+      "camera_last": 23
+    },
+    {
+      "name": "skinpath",
+      "label": "Rumpfmitte",
+      "first": 686,
+      "last": 714,
+      "camera_first": 15,
+      "camera_last": 43
+    },
+    {
+      "name": "parting",
+      "label": "Bruch",
+      "first": 715,
+      "last": 758,
+      "camera_first": 42,
+      "camera_last": 85
+    },
+    {
+      "name": "between",
+      "label": "Zwischen den Trümmern",
+      "first": 759,
+      "last": 802,
+      "camera_first": 1,
+      "camera_last": 44
+    },
+    {
+      "name": "shoulder",
+      "label": "Gegenkurs",
+      "first": 803,
+      "last": 832,
+      "camera_first": 25,
+      "camera_last": 54
+    },
+    {
+      "name": "return",
+      "label": "Rückfeuer",
+      "first": 833,
+      "last": 885,
+      "camera_first": 1,
+      "camera_last": 53
+    },
+    {
+      "name": "pit",
+      "label": "Vordergeschütz",
+      "first": 886,
+      "last": 959,
+      "camera_first": 1,
+      "camera_last": 74
+    },
+    {
+      "name": "signal",
+      "label": "Startsignal",
+      "first": 960,
+      "last": 1017,
+      "camera_first": 1,
+      "camera_last": 58
+    },
+    {
+      "name": "shatter",
+      "label": "Hangar",
+      "first": 1018,
+      "last": 1282,
+      "camera_first": 18,
+      "camera_last": 282
+    },
+    {
+      "name": "grey",
+      "label": "Grau Eins",
+      "first": 1283,
+      "last": 1367,
+      "camera_first": 1,
+      "camera_last": 85
+    },
+    {
+      "name": "sheet",
+      "label": "Maschinenraum",
+      "first": 1368,
+      "last": 1407,
+      "camera_first": 4,
+      "camera_last": 43
+    },
+    {
+      "name": "drum",
+      "label": "Hubturbine",
+      "first": 1408,
+      "last": 1453,
+      "camera_first": 27,
+      "camera_last": 72
+    },
+    {
+      "name": "top",
+      "label": "Austritt",
+      "first": 1454,
+      "last": 1493,
+      "camera_first": 45,
+      "camera_last": 84
+    },
+    {
+      "name": "ambush",
+      "label": "Hinterhalt",
+      "first": 1494,
+      "last": 1566,
+      "camera_first": 1,
+      "camera_last": 73
+    },
+    {
+      "name": "tower",
+      "label": "Aufbauten",
+      "first": 1567,
+      "last": 1638,
+      "camera_first": 1,
+      "camera_last": 72
+    },
+    {
+      "name": "breach",
+      "label": "Durchschlag",
+      "first": 1639,
+      "last": 1719,
+      "camera_first": 1,
+      "camera_last": 81
+    },
+    {
+      "name": "collapse",
+      "label": "Geschütz fällt",
+      "first": 1720,
+      "last": 1794,
+      "camera_first": 11,
+      "camera_last": 85
+    },
+    {
+      "name": "canopy",
+      "label": "Cockpit",
+      "first": 1795,
+      "last": 1860,
+      "camera_first": 1,
+      "camera_last": 66
+    },
+    {
+      "name": "drop",
+      "label": "Absturz",
+      "first": 1861,
+      "last": 1981,
+      "camera_first": 1,
+      "camera_last": 121
+    },
+    {
+      "name": "forefoot",
+      "label": "Erster Kontakt",
+      "first": 1982,
+      "last": 2077,
+      "camera_first": 1,
+      "camera_last": 96
+    },
+    {
+      "name": "impact",
+      "label": "Aufprall",
+      "first": 2078,
+      "last": 2250,
+      "camera_first": 1,
+      "camera_last": 173
+    },
+    {
+      "name": "wave",
+      "label": "Flutwelle",
+      "first": 2251,
+      "last": 2370,
+      "camera_first": 1,
+      "camera_last": 120
+    },
+    {
+      "name": "crest",
+      "label": "Wellenflug",
+      "first": 2371,
+      "last": 2461,
+      "camera_first": 1,
+      "camera_last": 91
+    },
+    {
+      "name": "advance",
+      "label": "Vorlauf",
+      "first": 2462,
+      "last": 2522,
+      "camera_first": 1,
+      "camera_last": 61
+    },
+    {
+      "name": "bell",
+      "label": "Glockenboje",
+      "first": 2523,
+      "last": 2666,
+      "camera_first": 1,
+      "camera_last": 144
+    },
+    {
+      "name": "deep",
+      "label": "Unter Wasser",
+      "first": 2667,
+      "last": 3042,
+      "camera_first": 1,
+      "camera_last": 376
+    },
+    {
+      "name": "hatch",
+      "label": "Luke",
+      "first": 3043,
+      "last": 3210,
+      "camera_first": 1,
+      "camera_last": 168
+    },
+    {
+      "name": "axis",
+      "label": "Kielachse",
+      "first": 3211,
+      "last": 3426,
+      "camera_first": 1,
+      "camera_last": 216
+    },
+    {
+      "name": "echo",
+      "label": "Abgrund",
+      "first": 3427,
+      "last": 3906,
+      "camera_first": 1,
+      "camera_last": 480
+    }
+  ],
+  "water": {
+    "level": 0.0,
+    "x": 102.0,
+    "buoy": [
+      102.0,
+      -2291.0,
+      0.0
+    ],
+    "sample": "surge_tip.trace(t,102), crest and height",
+    "measured": [
+      0.0,
+      38.5
+    ],
+    "fade_end": 49.5,
+    "coast_mps": 55.814605712890625,
+    "nominal_frame": 2027.2121555498327,
+    "contacts": [
+      {
+        "actor": "BW2",
+        "index": 2,
+        "frame": 2015.4028642344724,
+        "t": -0.2256091711627837,
+        "point": [
+          912.6700808078843,
+          -228.8906422891173,
+          0.0
+        ],
+        "local": [
+          864.0,
+          -190.85802233366329,
+          -38.72264077249077
+        ],
+        "velocity_mps": [
+          140.6880098157509,
+          -3.7100169800526817,
+          -205.10900733781182
+        ],
+        "centre_submerged": 2054,
+        "fully_wet": 2105
+      },
+      {
+        "actor": "BW1",
+        "index": 1,
+        "frame": 2038.5595193840393,
+        "t": 0.22750958287238365,
+        "point": [
+          948.0546067242495,
+          242.60711119433677,
+          0.0
+        ],
+        "local": [
+          864.0,
+          157.99999996521868,
+          -45.610436798933776
+        ],
+        "velocity_mps": [
+          133.97024990408423,
+          17.302280907619547,
+          -196.13458586881066
+        ],
+        "centre_submerged": 2059,
+        "fully_wet": 2093
+      },
+      {
+        "actor": "BW0",
+        "index": 0,
+        "frame": 2052.9319580480337,
+        "t": 0.6423992714155369,
+        "point": [
+          377.42433650892906,
+          -244.37945339420978,
+          0.0
+        ],
+        "local": [
+          414.0466694784118,
+          -209.28949256345496,
+          -63.606854535381515
+        ],
+        "velocity_mps": [
+          104.85338368308928,
+          -5.971808716088722,
+          -195.9011006333707
+        ],
+        "centre_submerged": 2088,
+        "fully_wet": 2193
+      },
+      {
+        "actor": "BW4",
+        "index": 4,
+        "frame": 2086.4226314267125,
+        "t": 2.3409429761130225,
+        "point": [
+          -451.39026480606213,
+          -138.89571774927438,
+          2.842170943040401e-14
+        ],
+        "local": [
+          -527.0,
+          -199.0,
+          -143.0
+        ],
+        "velocity_mps": [
+          88.17032198442604,
+          4.997973204645369,
+          -184.25214516609236
+        ],
+        "centre_submerged": 2104,
+        "fully_wet": 2127
+      },
+      {
+        "actor": "BW3",
+        "index": 3,
+        "frame": 2115.4187155436566,
+        "t": 3.549113147652359,
+        "point": [
+          -284.4562567988664,
+          235.20495426876087,
+          0.0
+        ],
+        "local": [
+          -527.0,
+          199.0,
+          -143.0
+        ],
+        "velocity_mps": [
+          30.97502098904499,
+          8.84202836376679,
+          -105.87532781020573
+        ],
+        "centre_submerged": 2183,
+        "fully_wet": 2267
+      }
+    ],
+    "first_contact": {
+      "actor": "BW2",
+      "index": 2,
+      "frame": 2015.4028642344724,
+      "t": -0.2256091711627837,
+      "point": [
+        912.6700808078843,
+        -228.8906422891173,
+        0.0
+      ],
+      "local": [
+        864.0,
+        -190.85802233366329,
+        -38.72264077249077
+      ],
+      "velocity_mps": [
+        140.6880098157509,
+        -3.7100169800526817,
+        -205.10900733781182
+      ],
+      "centre_submerged": 2054,
+      "fully_wet": 2105
+    },
+    "method": "Solver hull proxies and centreline boxes intersected with mean sea level. The wave cache has local displacement."
+  },
+  "waterline": 0.0,
+  "impact_frame": 2015.4028642344724,
+  "impact_source": [
+    912.6700808078843,
+    -228.8906422891173,
+    0.0
+  ],
+  "ne": 81,
+  "readback": {
+    "sample_frames": [
+      0,
+      95,
+      424,
+      555,
+      608,
+      672,
+      681,
+      696,
+      801,
+      1018,
+      1098,
+      1147,
+      1418,
+      1567,
+      1724,
+      1782,
+      1835,
+      1861,
+      1878,
+      2017,
+      2234,
+      2371,
+      2462,
+      2580,
+      2791,
+      3400,
+      3906
+    ],
+    "camera_m": 0.00047569454545737244,
+    "camera_axis": 4.5170212337186655e-07,
+    "camera_focal_px": 0.00017905013646668522,
+    "nozzle_m": 0.00390625,
+    "nozzle_axis": 2.701970960583555e-07,
+    "nozzle_length_m": 0.000293964704951577,
+    "radius_m": 1.1237275309383676e-05
+  },
+  "peak_round": 6,
+  "peak_impact": 6,
+  "peak_muzzle": 3,
+  "nr": 16,
+  "ni": 32,
+  "nmuzzle": 32,
+  "effect_types": [
+    "armour",
+    "scar",
+    "corvette",
+    "gun",
+    "hangar",
+    "drive",
+    "tower",
+    "muzzle"
+  ],
+  "effect_units": "Radius is in metres. Impact age and life follow story seconds. Muzzle age and life follow exposure seconds. Id is the zero-based flight index. All inactive slots have gain zero.",
+  "events": [
+    {
+      "kind": "flight",
+      "name": "Scar / glancing",
+      "to": "BW2",
+      "start": 424.234,
+      "end": 505.0,
+      "p0": [
+        4451.420881651807,
+        -857.4916818610499,
+        2095.0928737087847
+      ],
+      "p1": [
+        -7918.66567387692,
+        -504.9106858736909,
+        1436.8015555409368
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          424.234,
+          4451.420881651807,
+          -857.4916818610499,
+          2095.0928737087847
+        ],
+        [
+          462.0,
+          -7076.557858372912,
+          -173.62404446687896,
+          1331.9022647050074
+        ],
+        [
+          464.7,
+          -7136.516029253126,
+          -174.21178891880905,
+          1325.6382015490642
+        ],
+        [
+          505.0,
+          -7918.66567387692,
+          -504.9106858736909,
+          1436.8015555409368
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": -1,
+      "length": 16.5,
+      "id": 0,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.0360000133514404,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 23.255760102272035
+    },
+    {
+      "kind": "flight",
+      "name": "Companion / wide",
+      "to": "BW2",
+      "start": 424.67,
+      "end": 468.0,
+      "p0": [
+        4447.657953831049,
+        -904.9764814795348,
+        2097.9172510013295
+      ],
+      "p1": [
+        -8281.186434306688,
+        -664.3317543446199,
+        1470.717528650516
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          424.67,
+          4447.657953831049,
+          -904.9764814795348,
+          2097.9172510013295
+        ],
+        [
+          468.0,
+          -8281.186434306688,
+          -664.3317543446199,
+          1470.717528650516
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": 1,
+      "length": 16.5,
+      "id": 1,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.0360000133514404,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 23.255760102272035
+    },
+    {
+      "kind": "hit",
+      "name": "Scar / glancing",
+      "to": "BW2",
+      "frame": 462.0,
+      "p": [
+        -7076.557858372912,
+        -173.62404446687896,
+        1331.9022647050074
+      ],
+      "local": [
+        568.6099999999998,
+        -251.69,
+        3.7169999999999703
+      ],
+      "id": 0,
+      "slot": 0,
+      "to_index": 2,
+      "t": -60.848333333333336,
+      "direction": [
+        -0.996072247070059,
+        0.05908941971871155,
+        -0.06594330211711764
+      ],
+      "radius": 7.6,
+      "life": 0.68,
+      "type": 1
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 1",
+      "to": "SN_C",
+      "start": 533.7,
+      "end": 542.22,
+      "p0": [
+        -3433.823541299197,
+        -1503.3114571879985,
+        1847.217606961469
+      ],
+      "p1": [
+        -4150.635,
+        -1648.0,
+        1816.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          533.7,
+          -3433.823541299197,
+          -1503.3114571879985,
+          1847.217606961469
+        ],
+        [
+          542.22,
+          -4150.635,
+          -1648.0,
+          1816.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 2,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 1",
+      "to": "PK_A",
+      "start": 535.66,
+      "end": 552.17,
+      "p0": [
+        -3912.746549598048,
+        -1624.5065148913247,
+        1808.4133316078799
+      ],
+      "p1": [
+        -2414.5891666666666,
+        -1438.0,
+        1854.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          535.66,
+          -3912.746549598048,
+          -1624.5065148913247,
+          1808.4133316078799
+        ],
+        [
+          552.17,
+          -2414.5891666666666,
+          -1438.0,
+          1854.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 4.87,
+      "id": 3,
+      "slot": 1,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 2",
+      "to": "SN_C",
+      "start": 540.69,
+      "end": 548.13,
+      "p0": [
+        -3458.081024164456,
+        -1494.49059764008,
+        1839.4947445122825
+      ],
+      "p1": [
+        -4136.3525,
+        -1615.0,
+        1832.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          540.69,
+          -3458.081024164456,
+          -1494.49059764008,
+          1839.4947445122825
+        ],
+        [
+          548.13,
+          -4136.3525,
+          -1615.0,
+          1832.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 4,
+      "slot": 2,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 3",
+      "to": "SN_C",
+      "start": 549.69,
+      "end": 557.2,
+      "p0": [
+        -3486.7253307677065,
+        -1495.4599091351367,
+        1829.6443682517602
+      ],
+      "p1": [
+        -4114.4333333333325,
+        -1665.0,
+        1810.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          549.69,
+          -3486.7253307677065,
+          -1495.4599091351367,
+          1829.6443682517602
+        ],
+        [
+          557.2,
+          -4114.4333333333325,
+          -1665.0,
+          1810.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 5,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / aft cut",
+      "to": "PK_A",
+      "start": 553.67,
+      "end": 559.6239055119406,
+      "p0": [
+        -3869.097221015199,
+        -1625.0752734237458,
+        1808.2770641684501
+      ],
+      "p1": [
+        -3459.268713257855,
+        -1499.545641783517,
+        1817.6569548965274
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          553.67,
+          -3869.097221015199,
+          -1625.0752734237458,
+          1808.2770641684501
+        ],
+        [
+          559.6239055119406,
+          -3459.268713257855,
+          -1499.545641783517,
+          1817.6569548965274
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 4.87,
+      "id": 6,
+      "slot": 3,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Picket / aft cut",
+      "to": "PK_A",
+      "frame": 559.6239055119406,
+      "p": [
+        -3459.268713257855,
+        -1499.545641783517,
+        1817.6569548965274
+      ],
+      "local": [
+        -23.92554473876966,
+        11.34751701354988,
+        6.4984197616577974
+      ],
+      "id": 6,
+      "slot": 0,
+      "to_index": 12,
+      "t": -56.780670603669144,
+      "direction": [
+        0.9559241063130641,
+        0.2927975937987769,
+        0.02187857479856044
+      ],
+      "radius": 9.0,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 3",
+      "to": "PK_A",
+      "start": 561.62,
+      "end": 575.92,
+      "p0": [
+        -3851.6741551568316,
+        -1619.761521562569,
+        1809.5185231549242
+      ],
+      "p1": [
+        -2503.1933333333336,
+        -1164.0,
+        1949.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          561.62,
+          -3851.6741551568316,
+          -1619.761521562569,
+          1809.5185231549242
+        ],
+        [
+          575.92,
+          -2503.1933333333336,
+          -1164.0,
+          1949.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 4.87,
+      "id": 7,
+      "slot": 1,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 4",
+      "to": "SN_C",
+      "start": 566.73,
+      "end": 573.54,
+      "p0": [
+        -3543.7821847422483,
+        -1479.2444844306715,
+        1810.294969592636
+      ],
+      "p1": [
+        -4074.9449999999997,
+        -1625.0,
+        1814.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          566.73,
+          -3543.7821847422483,
+          -1479.2444844306715,
+          1810.294969592636
+        ],
+        [
+          573.54,
+          -4074.9449999999997,
+          -1625.0,
+          1814.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 8,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / passing 4",
+      "to": "PK_A",
+      "start": 576.66,
+      "end": 589.51,
+      "p0": [
+        -3816.2081569579477,
+        -1618.3362178175025,
+        1805.130897452285
+      ],
+      "p1": [
+        -2789.350833333333,
+        -929.0,
+        1592.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          576.66,
+          -3816.2081569579477,
+          -1618.3362178175025,
+          1805.130897452285
+        ],
+        [
+          589.51,
+          -2789.350833333333,
+          -929.0,
+          1592.0
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 4.87,
+      "id": 9,
+      "slot": 2,
+      "from_index": 10,
+      "to_index": 12,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 5",
+      "to": "SN_C",
+      "start": 581.72,
+      "end": 587.35,
+      "p0": [
+        -3583.2519205085237,
+        -1464.1205257599497,
+        1798.0793124382722
+      ],
+      "p1": [
+        -4041.570833333333,
+        -1674.0,
+        1817.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          581.72,
+          -3583.2519205085237,
+          -1464.1205257599497,
+          1798.0793124382722
+        ],
+        [
+          587.35,
+          -4041.570833333333,
+          -1674.0,
+          1817.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": 1,
+      "length": 5.36,
+      "id": 10,
+      "slot": 0,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Screen / overhead",
+      "to": "SN_C",
+      "start": 584.65,
+      "end": 595.6,
+      "p0": [
+        4199.02807671844,
+        -772.2064623697769,
+        1930.5187623876595
+      ],
+      "p1": [
+        -4125.633333333333,
+        -1753.0,
+        1682.0
+      ],
+      "hit": false,
+      "partial": true,
+      "points": [
+        [
+          584.65,
+          4199.02807671844,
+          -772.2064623697769,
+          1930.5187623876595
+        ],
+        [
+          595.6,
+          -4125.633333333333,
+          -1753.0,
+          1682.0
+        ]
+      ],
+      "from": "AV",
+      "length": 14.7,
+      "id": 11,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 10,
+      "radius": 2.7047998905181885,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "flight",
+      "name": "Picket / return 6",
+      "to": "SN_C",
+      "start": 587.76,
+      "end": 593.09,
+      "p0": [
+        -3600.618405734259,
+        -1449.7173132291691,
+        1789.4352231540302
+      ],
+      "p1": [
+        -4027.6991666666663,
+        -1626.0,
+        1760.0
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          587.76,
+          -3600.618405734259,
+          -1449.7173132291691,
+          1789.4352231540302
+        ],
+        [
+          593.09,
+          -4027.6991666666663,
+          -1626.0,
+          1760.0
+        ]
+      ],
+      "from": "PK_A",
+      "gun": "22",
+      "barrel": -1,
+      "length": 5.36,
+      "id": 12,
+      "slot": 3,
+      "from_index": 12,
+      "to_index": 10,
+      "radius": 0.5157705545425415,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.950802447795868
+    },
+    {
+      "kind": "flight",
+      "name": "Snipe / internal detonation",
+      "to": "SN_A1",
+      "start": 608.4,
+      "end": 680.866,
+      "p0": [
+        3709.257563599814,
+        -870.5157953256286,
+        2110.1058272065457
+      ],
+      "p1": [
+        2433.0164248514557,
+        -849.1668019870514,
+        2108.023485400003
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          608.4,
+          3709.257563599814,
+          -870.5157953256286,
+          2110.1058272065457
+        ],
+        [
+          672.0,
+          2452.046686213945,
+          -858.1216659495279,
+          2108.373485400003
+        ],
+        [
+          680.866,
+          2433.0164248514557,
+          -849.1668019870514,
+          2108.023485400003
+        ]
+      ],
+      "from": "AV",
+      "gun": "22 A",
+      "barrel": 1,
+      "length": 5.612,
+      "id": 13,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 16,
+      "radius": 1.0326080322265625,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 7.909777526855469
+    },
+    {
+      "kind": "hit",
+      "name": "Snipe / internal detonation",
+      "to": "SN_A1",
+      "frame": 680.866,
+      "p": [
+        2433.0164248514557,
+        -849.1668019870514,
+        2108.023485400003
+      ],
+      "local": [
+        16.169999999999956,
+        -1.0658141036401503e-14,
+        -0.17999999999983632
+      ],
+      "id": 13,
+      "slot": 0,
+      "to_index": 16,
+      "t": -51.95625,
+      "direction": [
+        -0.9047035708846599,
+        0.4257165600262204,
+        -0.016639090960342252
+      ],
+      "radius": 57.0,
+      "life": 2.34,
+      "type": 2
+    },
+    {
+      "kind": "flight",
+      "name": "Anvil / forward pit",
+      "to": "AV",
+      "start": 849.399,
+      "end": 900.1476681523798,
+      "p0": [
+        -5337.64104481295,
+        -162.8530239214586,
+        2063.6270927626133
+      ],
+      "p1": [
+        2622.8676267779906,
+        -853.5625387775297,
+        2084.4177929714983
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          849.399,
+          -5337.64104481295,
+          -162.8530239214586,
+          2063.6270927626133
+        ],
+        [
+          900.1476681523798,
+          2622.8676267779906,
+          -853.5625387775297,
+          2084.4177929714983
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S3",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 14,
+      "slot": 0,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 1",
+      "to": "AV",
+      "start": 849.859,
+      "end": 900.5892681523798,
+      "p0": [
+        -5333.8712373408935,
+        -147.80431160696006,
+        2065.0352874032396
+      ],
+      "p1": [
+        2934.5378806381786,
+        -1363.2159351152088,
+        2237.8122945849213
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          849.859,
+          -5333.8712373408935,
+          -147.80431160696006,
+          2065.0352874032396
+        ],
+        [
+          900.5892681523798,
+          2934.5378806381786,
+          -1363.2159351152088,
+          2237.8122945849213
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S3",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 15,
+      "slot": 1,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 2",
+      "to": "AV",
+      "start": 862.399,
+      "end": 912.6276681523798,
+      "p0": [
+        -4981.224419259048,
+        -155.61325300189898,
+        2075.7460443830055
+      ],
+      "p1": [
+        2981.245664327752,
+        -1182.0577788329285,
+        2291.7792758269948
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          862.399,
+          -4981.224419259048,
+          -155.61325300189898,
+          2075.7460443830055
+        ],
+        [
+          912.6276681523798,
+          2981.245664327752,
+          -1182.0577788329285,
+          2291.7792758269948
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 16,
+      "slot": 2,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 3",
+      "to": "AV",
+      "start": 862.859,
+      "end": 913.0692681523798,
+      "p0": [
+        -4976.4641288190105,
+        -136.86518943269738,
+        2076.360960421973
+      ],
+      "p1": [
+        3055.46509612123,
+        -1236.1199975321306,
+        2346.908835700056
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          862.859,
+          -4976.4641288190105,
+          -136.86518943269738,
+          2076.360960421973
+        ],
+        [
+          913.0692681523798,
+          3055.46509612123,
+          -1236.1199975321306,
+          2346.908835700056
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 17,
+      "slot": 3,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 4",
+      "to": "AV",
+      "start": 868.399,
+      "end": 918.3876681523798,
+      "p0": [
+        -4951.565873442808,
+        154.92411568848735,
+        2078.5015949321196
+      ],
+      "p1": [
+        3105.041247274944,
+        -1289.199184946861,
+        2402.0443340001048
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          868.399,
+          -4951.565873442808,
+          154.92411568848735,
+          2078.5015949321196
+        ],
+        [
+          918.3876681523798,
+          3105.041247274944,
+          -1289.199184946861,
+          2402.0443340001048
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": -1,
+      "length": 10.63,
+      "id": 18,
+      "slot": 4,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Deck / wide 5",
+      "to": "AV",
+      "start": 868.859,
+      "end": 918.8292681523798,
+      "p0": [
+        -4945.883744546654,
+        173.5916111347645,
+        2079.1147450156423
+      ],
+      "p1": [
+        3179.2579549442335,
+        -1343.2797846084827,
+        2457.1548292199373
+      ],
+      "hit": false,
+      "partial": false,
+      "points": [
+        [
+          868.859,
+          -4945.883744546654,
+          173.5916111347645,
+          2079.1147450156423
+        ],
+        [
+          918.8292681523798,
+          3179.2579549442335,
+          -1343.2797846084827,
+          2457.1548292199373
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": 1,
+      "length": 10.63,
+      "id": 19,
+      "slot": 5,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 3,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "hit",
+      "name": "Anvil / forward pit",
+      "to": "AV",
+      "frame": 900.1476681523798,
+      "p": [
+        2622.8676267779906,
+        -853.5625387775297,
+        2084.4177929714983
+      ],
+      "local": [
+        414.290802001953,
+        57.63843536376948,
+        68.78713989257794
+      ],
+      "id": 14,
+      "slot": 0,
+      "to_index": 5,
+      "t": -43.05051382698417,
+      "direction": [
+        0.996253492789402,
+        -0.08644193418618691,
+        0.002601945246860653
+      ],
+      "radius": 74.0,
+      "life": 2.7,
+      "type": 3
+    },
+    {
+      "kind": "flight",
+      "name": "Hangar / burst",
+      "to": "BW0",
+      "start": 1097.7392922660324,
+      "end": 1101.291833336,
+      "p0": [
+        -4582.458979337205,
+        -152.6795387126816,
+        1999.440571998167
+      ],
+      "p1": [
+        -4579.155595876925,
+        -155.06856608060895,
+        1998.7273914280995
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1097.7392922660324,
+          -4582.458979337205,
+          -152.6795387126816,
+          1999.440571998167
+        ],
+        [
+          1101.291833336,
+          -4579.155595876925,
+          -155.06856608060895,
+          1998.7273914280995
+        ]
+      ],
+      "from": "AV",
+      "length": 2.985,
+      "id": 20,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 0,
+      "radius": 0.549239993095398,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "hit",
+      "name": "Hangar / burst",
+      "to": "BW0",
+      "frame": 1101.291833336,
+      "p": [
+        -4579.155595876925,
+        -155.06856608060895,
+        1998.7273914280995
+      ],
+      "local": [
+        -106.152809143066,
+        -168.15393066406256,
+        -12.186503410339277
+      ],
+      "id": 20,
+      "slot": 0,
+      "to_index": 0,
+      "t": -34.7584694444,
+      "direction": [
+        0.7981790616146249,
+        -0.5772480384527225,
+        -0.17232204647833385
+      ],
+      "radius": 21.5,
+      "life": 1.31,
+      "type": 4
+    },
+    {
+      "kind": "flight",
+      "name": "Drive / belt",
+      "to": "BW2",
+      "start": 1368.0,
+      "end": 1391.8177905308464,
+      "p0": [
+        -2683.7502999416056,
+        59.7349737972681,
+        2170.5474250634943
+      ],
+      "p1": [
+        -2812.9300343828604,
+        -195.7234723637067,
+        2054.6766554400356
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1368.0,
+          -2683.7502999416056,
+          59.7349737972681,
+          2170.5474250634943
+        ],
+        [
+          1391.8177905308464,
+          -2812.9300343828604,
+          -195.7234723637067,
+          2054.6766554400356
+        ]
+      ],
+      "from": "AV",
+      "length": 14.86,
+      "id": 21,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 2.7342400550842285,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "hit",
+      "name": "Drive / belt",
+      "to": "BW2",
+      "frame": 1391.8177905308464,
+      "p": [
+        -2812.9300343828604,
+        -195.7234723637067,
+        2054.6766554400356
+      ],
+      "local": [
+        387.5208129882814,
+        -203.53930664062497,
+        51.42300415039041
+      ],
+      "id": 21,
+      "slot": 0,
+      "to_index": 2,
+      "t": -25.774583333333336,
+      "direction": [
+        -0.41829522059274776,
+        -0.8271966771829784,
+        -0.3751996344437238
+      ],
+      "radius": 83.0,
+      "life": 2.23,
+      "type": 5
+    },
+    {
+      "kind": "flight",
+      "name": "Drive / lift cell",
+      "to": "BW2",
+      "start": 1400.0989956958392,
+      "end": 1415.0653319283456,
+      "p0": [
+        -2428.2442208849006,
+        -200.6003485820919,
+        1710.8493854534336
+      ],
+      "p1": [
+        -2704.0945383266635,
+        -195.02573888221275,
+        1933.3885238053012
+      ],
+      "hit": true,
+      "partial": true,
+      "points": [
+        [
+          1400.0989956958392,
+          -2428.2442208849006,
+          -200.6003485820919,
+          1710.8493854534336
+        ],
+        [
+          1415.0653319283456,
+          -2704.0945383266635,
+          -195.02573888221275,
+          1933.3885238053012
+        ]
+      ],
+      "from": "AV",
+      "length": 18.614,
+      "id": 22,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 3.424976110458374,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ]
+    },
+    {
+      "kind": "hit",
+      "name": "Drive / lift cell",
+      "to": "BW2",
+      "frame": 1415.0653319283456,
+      "p": [
+        -2704.0945383266635,
+        -195.02573888221275,
+        1933.3885238053012
+      ],
+      "local": [
+        425.8999938964844,
+        -204.13000488281259,
+        -69.68000030517572
+      ],
+      "id": 22,
+      "slot": 1,
+      "to_index": 2,
+      "t": -25.223333333333336,
+      "direction": [
+        -0.7782075727251159,
+        0.015726657571632895,
+        0.6278101990210961
+      ],
+      "radius": 83.0,
+      "life": 2.23,
+      "type": 5
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 1",
+      "to": "AV",
+      "start": 1501.0,
+      "end": 1507.0,
+      "p0": [
+        245.94392995475897,
+        -642.2557734784502,
+        1916.0174707721708
+      ],
+      "p1": [
+        441.3414081428807,
+        -747.9155914032867,
+        1971.5839078767024
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1501.0,
+          245.94392995475897,
+          -642.2557734784502,
+          1916.0174707721708
+        ],
+        [
+          1507.0,
+          441.3414081428807,
+          -747.9155914032867,
+          1971.5839078767024
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 23,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 1",
+      "to": "AV",
+      "frame": 1507.0,
+      "p": [
+        441.3414081428807,
+        -747.9155914032867,
+        1971.5839078767024
+      ],
+      "local": [
+        173.99999999999997,
+        61.0,
+        -81.58000183105479
+      ],
+      "id": 23,
+      "slot": 0,
+      "to_index": 5,
+      "t": -22.39,
+      "direction": [
+        0.8533389486577747,
+        -0.4614370603931005,
+        0.24266948304106536
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 2",
+      "to": "AV",
+      "start": 1508.0,
+      "end": 1514.0,
+      "p0": [
+        122.95167061118588,
+        -990.7412854185213,
+        1821.0741404554926
+      ],
+      "p1": [
+        593.09177557337,
+        -829.8361566550469,
+        1985.5971865618421
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1508.0,
+          122.95167061118588,
+          -990.7412854185213,
+          1821.0741404554926
+        ],
+        [
+          1514.0,
+          593.09177557337,
+          -829.8361566550469,
+          1985.5971865618421
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 24,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 2",
+      "to": "AV",
+      "frame": 1514.0,
+      "p": [
+        593.09177557337,
+        -829.8361566550469,
+        1985.5971865618421
+      ],
+      "local": [
+        -12.714141845703114,
+        134.57543945312509,
+        -69.31732177734382
+      ],
+      "id": 24,
+      "slot": 1,
+      "to_index": 5,
+      "t": -22.098333333333333,
+      "direction": [
+        0.8981728740436017,
+        0.30739905067547935,
+        0.3143108524630841
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 3",
+      "to": "AV",
+      "start": 1514.0,
+      "end": 1520.0,
+      "p0": [
+        260.1506166135923,
+        -612.5881882182167,
+        1861.4235122997127
+      ],
+      "p1": [
+        630.6907091427463,
+        -794.824030551985,
+        1973.9166832141589
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1514.0,
+          260.1506166135923,
+          -612.5881882182167,
+          1861.4235122997127
+        ],
+        [
+          1520.0,
+          630.6907091427463,
+          -794.824030551985,
+          1973.9166832141589
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 25,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 3",
+      "to": "AV",
+      "frame": 1520.0,
+      "p": [
+        630.6907091427463,
+        -794.824030551985,
+        1973.9166832141589
+      ],
+      "local": [
+        -74.56790161132815,
+        97.72313690185548,
+        -81.58000183105476
+      ],
+      "id": 25,
+      "slot": 2,
+      "to_index": 5,
+      "t": -21.848333333333333,
+      "direction": [
+        0.8657937836041693,
+        -0.4258072543932127,
+        0.2628484475481847
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 4",
+      "to": "AV",
+      "start": 1522.0,
+      "end": 1529.0,
+      "p0": [
+        133.08429811157566,
+        -1007.2090912083155,
+        1775.8534485513126
+      ],
+      "p1": [
+        692.5848481007318,
+        -799.3372024416665,
+        1975.0452023317252
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1522.0,
+          133.08429811157566,
+          -1007.2090912083155,
+          1775.8534485513126
+        ],
+        [
+          1529.0,
+          692.5848481007318,
+          -799.3372024416665,
+          1975.0452023317252
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 26,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 4",
+      "to": "AV",
+      "frame": 1529.0,
+      "p": [
+        692.5848481007318,
+        -799.3372024416665,
+        1975.0452023317252
+      ],
+      "local": [
+        -176.53903198242196,
+        99.19065856933591,
+        -81.58001708984386
+      ],
+      "id": 26,
+      "slot": 3,
+      "to_index": 5,
+      "t": -21.473333333333333,
+      "direction": [
+        0.8891845190114833,
+        0.33035975645164917,
+        0.31656487876503936
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 5",
+      "to": "AV",
+      "start": 1532.0,
+      "end": 1539.0,
+      "p0": [
+        281.81491225156003,
+        -593.5588790508954,
+        1842.3031601552252
+      ],
+      "p1": [
+        810.5067025625307,
+        -780.0543589530295,
+        1972.7640600510026
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1532.0,
+          281.81491225156003,
+          -593.5588790508954,
+          1842.3031601552252
+        ],
+        [
+          1539.0,
+          810.5067025625307,
+          -780.0543589530295,
+          1972.7640600510026
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 27,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 5",
+      "to": "AV",
+      "frame": 1539.0,
+      "p": [
+        810.5067025625307,
+        -780.0543589530295,
+        1972.7640600510026
+      ],
+      "local": [
+        -337.9680786132813,
+        73.4432601928711,
+        -84.46047973632815
+      ],
+      "id": 27,
+      "slot": 0,
+      "to_index": 5,
+      "t": -21.056666666666665,
+      "direction": [
+        0.9185051827837091,
+        -0.3240017492140178,
+        0.22665192632254813
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 6",
+      "to": "AV",
+      "start": 1540.0,
+      "end": 1547.0,
+      "p0": [
+        151.97396244023884,
+        -999.6904334061956,
+        1811.1773933074494
+      ],
+      "p1": [
+        859.1874412640939,
+        -846.0024986040713,
+        1987.6503319737612
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1540.0,
+          151.97396244023884,
+          -999.6904334061956,
+          1811.1773933074494
+        ],
+        [
+          1547.0,
+          859.1874412640939,
+          -846.0024986040713,
+          1987.6503319737612
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 28,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 7",
+      "to": "AV",
+      "start": 1544.0,
+      "end": 1550.0,
+      "p0": [
+        289.8503367344369,
+        -610.907809505216,
+        1895.229457425252
+      ],
+      "p1": [
+        751.2174837091777,
+        -737.2675050558507,
+        1970.539382605942
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1544.0,
+          289.8503367344369,
+          -610.907809505216,
+          1895.229457425252
+        ],
+        [
+          1550.0,
+          751.2174837091777,
+          -737.2675050558507,
+          1970.539382605942
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 29,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 6",
+      "to": "AV",
+      "frame": 1547.0,
+      "p": [
+        859.1874412640939,
+        -846.0024986040713,
+        1987.6503319737612
+      ],
+      "local": [
+        -426.9905090332032,
+        136.87898254394537,
+        -70.73248291015616
+      ],
+      "id": 28,
+      "slot": 1,
+      "to_index": 5,
+      "t": -20.723333333333333,
+      "direction": [
+        0.9493751311395181,
+        0.2063132386842834,
+        0.23690020666395517
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 8",
+      "to": "AV",
+      "start": 1547.0,
+      "end": 1554.0,
+      "p0": [
+        156.9215050465666,
+        -978.7713461621771,
+        1847.829835856689
+      ],
+      "p1": [
+        893.7403998318084,
+        -841.6041353468665,
+        1981.565991649322
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1547.0,
+          156.9215050465666,
+          -978.7713461621771,
+          1847.829835856689
+        ],
+        [
+          1554.0,
+          893.7403998318084,
+          -841.6041353468665,
+          1981.565991649322
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 30,
+      "slot": 2,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 7",
+      "to": "AV",
+      "frame": 1550.0,
+      "p": [
+        751.2174837091777,
+        -737.2675050558507,
+        1970.539382605942
+      ],
+      "local": [
+        -326.1370849609375,
+        35.23199081420905,
+        -87.34880828857433
+      ],
+      "id": 29,
+      "slot": 2,
+      "to_index": 5,
+      "t": -20.598333333333333,
+      "direction": [
+        0.9527459095288671,
+        -0.2609390023858185,
+        0.15551870919572805
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 9",
+      "to": "AV",
+      "start": 1550.0,
+      "end": 1557.0,
+      "p0": [
+        294.84327515832854,
+        -620.2614988400818,
+        1923.479433890881
+      ],
+      "p1": [
+        873.2006478409069,
+        -801.2694738570036,
+        1976.807907329282
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1550.0,
+          294.84327515832854,
+          -620.2614988400818,
+          1923.479433890881
+        ],
+        [
+          1557.0,
+          873.2006478409069,
+          -801.2694738570036,
+          1976.807907329282
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": 1,
+      "length": 7.53,
+      "id": 31,
+      "slot": 3,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 3,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 10",
+      "to": "AV",
+      "start": 1553.0,
+      "end": 1561.0,
+      "p0": [
+        162.861809874085,
+        -966.7491793246546,
+        1874.466809525415
+      ],
+      "p1": [
+        981.9080366521207,
+        -860.9367303115597,
+        2009.6886514973721
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1553.0,
+          162.861809874085,
+          -966.7491793246546,
+          1874.466809525415
+        ],
+        [
+          1561.0,
+          981.9080366521207,
+          -860.9367303115597,
+          2009.6886514973721
+        ]
+      ],
+      "from": "SN_D",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 32,
+      "slot": 1,
+      "from_index": 11,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 8",
+      "to": "AV",
+      "frame": 1554.0,
+      "p": [
+        893.7403998318084,
+        -841.6041353468665,
+        1981.565991649322
+      ],
+      "local": [
+        -493.4055175781251,
+        130.6131286621094,
+        -77.02986145019541
+      ],
+      "id": 30,
+      "slot": 3,
+      "to_index": 5,
+      "t": -20.431666666666665,
+      "direction": [
+        0.9678224882283321,
+        0.18017115496652308,
+        0.1756644135775636
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Keel / vent 11",
+      "to": "AV",
+      "start": 1556.0,
+      "end": 1564.0,
+      "p0": [
+        297.4007313654007,
+        -638.1472740115968,
+        1946.8357797144813
+      ],
+      "p1": [
+        807.5628707281223,
+        -746.9200366356508,
+        1971.3662713119286
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1556.0,
+          297.4007313654007,
+          -638.1472740115968,
+          1946.8357797144813
+        ],
+        [
+          1564.0,
+          807.5628707281223,
+          -746.9200366356508,
+          1971.3662713119286
+        ]
+      ],
+      "from": "SN_C",
+      "gun": "24 FORWARD",
+      "barrel": -1,
+      "length": 7.53,
+      "id": 33,
+      "slot": 0,
+      "from_index": 10,
+      "to_index": 5,
+      "radius": 0.39301055669784546,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 3.010460864305496
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 9",
+      "to": "AV",
+      "frame": 1557.0,
+      "p": [
+        873.2006478409069,
+        -801.2694738570036,
+        1976.807907329282
+      ],
+      "local": [
+        -484.19329833984375,
+        91.81144714355467,
+        -81.58000183105476
+      ],
+      "id": 31,
+      "slot": 4,
+      "to_index": 5,
+      "t": -20.306666666666665,
+      "direction": [
+        0.950678697925078,
+        -0.29753303775654594,
+        0.08765902551842471
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 10",
+      "to": "AV",
+      "frame": 1561.0,
+      "p": [
+        981.9080366521207,
+        -860.9367303115597,
+        2009.6886514973721
+      ],
+      "local": [
+        -614.9811401367189,
+        144.8186340332031,
+        -48.83674621582029
+      ],
+      "id": 32,
+      "slot": 5,
+      "to_index": 5,
+      "t": -20.14,
+      "direction": [
+        0.978725237588339,
+        0.12644135448561292,
+        0.16158432220822916
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Keel / vent 11",
+      "to": "AV",
+      "frame": 1564.0,
+      "p": [
+        807.5628707281223,
+        -746.9200366356508,
+        1971.3662713119286
+      ],
+      "local": [
+        -447.6876220703125,
+        42.32486343383788,
+        -87.13103485107432
+      ],
+      "id": 33,
+      "slot": 0,
+      "to_index": 5,
+      "t": -20.015,
+      "direction": [
+        0.9769373582174069,
+        -0.2082949069813262,
+        0.04697477881624155
+      ],
+      "radius": 9.5631,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 1",
+      "to": "AV",
+      "start": 1568.896,
+      "end": 1577.0,
+      "p0": [
+        480.27980409535365,
+        -1178.9218465811953,
+        2219.453869265876
+      ],
+      "p1": [
+        970.661694192607,
+        -775.6841377946074,
+        2136.5573344766526
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1568.896,
+          480.27980409535365,
+          -1178.9218465811953,
+          2219.453869265876
+        ],
+        [
+          1577.0,
+          970.661694192607,
+          -775.6841377946074,
+          2136.5573344766526
+        ]
+      ],
+      "from": "JET_T",
+      "length": 3.8,
+      "id": 34,
+      "slot": 1,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.6991999745368958,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 2",
+      "to": "AV",
+      "start": 1570.896,
+      "end": 1580.0,
+      "p0": [
+        499.4148731143184,
+        -1170.7068880434335,
+        2216.105730800247
+      ],
+      "p1": [
+        899.054325012029,
+        -790.7241427958679,
+        2121.5343884565527
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1570.896,
+          499.4148731143184,
+          -1170.7068880434335,
+          2216.105730800247
+        ],
+        [
+          1580.0,
+          899.054325012029,
+          -790.7241427958679,
+          2121.5343884565527
+        ]
+      ],
+      "from": "JET_T",
+      "length": 4.061999999999999,
+      "id": 35,
+      "slot": 0,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.7474079728126526,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "flight",
+      "name": "Tower / strike 3",
+      "to": "AV",
+      "start": 1573.896,
+      "end": 1583.0,
+      "p0": [
+        523.7315797795555,
+        -1151.7410472197291,
+        2217.360992859066
+      ],
+      "p1": [
+        981.1546214218357,
+        -783.5220183388199,
+        2179.4065812258204
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1573.896,
+          523.7315797795555,
+          -1151.7410472197291,
+          2217.360992859066
+        ],
+        [
+          1583.0,
+          981.1546214218357,
+          -783.5220183388199,
+          2179.4065812258204
+        ]
+      ],
+      "from": "JET_T",
+      "length": 4.324,
+      "id": 36,
+      "slot": 2,
+      "from_index": 26,
+      "to_index": 5,
+      "radius": 0.7956159710884094,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 1.62
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 1",
+      "to": "AV",
+      "frame": 1577.0,
+      "p": [
+        970.661694192607,
+        -775.6841377946074,
+        2136.5573344766526
+      ],
+      "local": [
+        -672.0000000000002,
+        63.000000000000064,
+        79.00000000000018
+      ],
+      "id": 34,
+      "slot": 1,
+      "to_index": 5,
+      "t": -19.473333333333333,
+      "direction": [
+        0.765897459024926,
+        0.6297922961254366,
+        -0.12947102378606642
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 2",
+      "to": "AV",
+      "frame": 1580.0,
+      "p": [
+        899.054325012029,
+        -790.7241427958679,
+        2121.5343884565527
+      ],
+      "local": [
+        -616.0000000000003,
+        82.99999999999997,
+        62.999999999999964
+      ],
+      "id": 35,
+      "slot": 2,
+      "to_index": 5,
+      "t": -19.348333333333333,
+      "direction": [
+        0.7142772698891124,
+        0.6791447555830163,
+        -0.16902775714018398
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "hit",
+      "name": "Tower / strike 3",
+      "to": "AV",
+      "frame": 1583.0,
+      "p": [
+        981.1546214218357,
+        -783.5220183388199,
+        2179.4065812258204
+      ],
+      "local": [
+        -711.0000000000002,
+        71.00000000000006,
+        121.99999999999991
+      ],
+      "id": 36,
+      "slot": 3,
+      "to_index": 5,
+      "t": -19.223333333333333,
+      "direction": [
+        0.7773486579305527,
+        0.6257545900997945,
+        -0.0645000541287118
+      ],
+      "radius": 36.0,
+      "life": 1.47,
+      "type": 6
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S4 1",
+      "to": "AV",
+      "start": 1656.42,
+      "end": 1663.1796542022864,
+      "p0": [
+        -1368.3793869615,
+        -181.9088356238728,
+        2026.8464978518005
+      ],
+      "p1": [
+        -819.9569493794214,
+        -451.5056889071325,
+        2083.018423346056
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1656.42,
+          -1368.3793869615,
+          -181.9088356238728,
+          2026.8464978518005
+        ],
+        [
+          1663.1796542022864,
+          -819.9569493794214,
+          -451.5056889071325,
+          2083.018423346056
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 37,
+      "slot": 0,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S4 2",
+      "to": "AV",
+      "start": 1658.43,
+      "end": 1664.1766542022865,
+      "p0": [
+        -1365.702775151809,
+        -196.2491075615054,
+        2026.7410714901735
+      ],
+      "p1": [
+        -823.8181701034831,
+        -436.9877055352081,
+        2083.3562698103224
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1658.43,
+          -1365.702775151809,
+          -196.2491075615054,
+          2026.7410714901735
+        ],
+        [
+          1664.1766542022865,
+          -823.8181701034831,
+          -436.9877055352081,
+          2083.3562698103224
+        ]
+      ],
+      "from": "BW2",
+      "gun": "50 S4",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 38,
+      "slot": 1,
+      "from_index": 2,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S4 1",
+      "to": "AV",
+      "frame": 1663.1796542022864,
+      "p": [
+        -819.9569493794214,
+        -451.5056889071325,
+        2083.018423346056
+      ],
+      "local": [
+        706.1173706054689,
+        -79.86520446777351,
+        -18.861442565918072
+      ],
+      "id": 37,
+      "slot": 0,
+      "to_index": 5,
+      "t": -15.882514408238066,
+      "direction": [
+        0.8936597971840463,
+        -0.4393107442663977,
+        0.09153270928511348
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S4 2",
+      "to": "AV",
+      "frame": 1664.1766542022865,
+      "p": [
+        -823.8181701034831,
+        -436.9877055352081,
+        2083.3562698103224
+      ],
+      "local": [
+        706.1173706054688,
+        -93.08520446777342,
+        -18.861442565917987
+      ],
+      "id": 38,
+      "slot": 1,
+      "to_index": 5,
+      "t": -15.840972741571395,
+      "direction": [
+        0.9097361424450645,
+        -0.4041609623486131,
+        0.09504771245335769
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 23 B 1",
+      "to": "BW2",
+      "start": 1673.18,
+      "end": 1683.933,
+      "p0": [
+        -451.7983116688574,
+        -516.9880219941209,
+        2259.3023133840584
+      ],
+      "p1": [
+        -1277.775078059046,
+        -213.69253880900553,
+        1970.0710176674067
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1673.18,
+          -451.7983116688574,
+          -516.9880219941209,
+          2259.3023133840584
+        ],
+        [
+          1683.933,
+          -1277.775078059046,
+          -213.69253880900553,
+          1970.0710176674067
+        ]
+      ],
+      "from": "AV",
+      "gun": "23 B",
+      "barrel": 1,
+      "length": 28.32,
+      "id": 39,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 4.575689315795898,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 35.04978015899658
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 23 B 2",
+      "to": "BW2",
+      "start": 1675.33,
+      "end": 1685.124,
+      "p0": [
+        -453.003227514699,
+        -486.29376809984655,
+        2258.592163283628
+      ],
+      "p1": [
+        -1272.0197115868355,
+        -237.41620412378234,
+        1970.5285123367064
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1675.33,
+          -453.003227514699,
+          -486.29376809984655,
+          2258.592163283628
+        ],
+        [
+          1685.124,
+          -1272.0197115868355,
+          -237.41620412378234,
+          1970.5285123367064
+        ]
+      ],
+      "from": "AV",
+      "gun": "23 B",
+      "barrel": -1,
+      "length": 28.32,
+      "id": 40,
+      "slot": 1,
+      "from_index": 5,
+      "to_index": 2,
+      "radius": 4.575689315795898,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 35.04978015899658
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 P4 1",
+      "to": "AV",
+      "start": 1682.07,
+      "end": 1691.7919883804889,
+      "p0": [
+        -1254.196347100355,
+        115.39246273015489,
+        1980.4601566858937
+      ],
+      "p1": [
+        -578.5505642265966,
+        -385.5763740651944,
+        2068.5911596957008
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1682.07,
+          -1254.196347100355,
+          115.39246273015489,
+          1980.4601566858937
+        ],
+        [
+          1691.7919883804889,
+          -578.5505642265966,
+          -385.5763740651944,
+          2068.5911596957008
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 41,
+      "slot": 2,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 23 B 1",
+      "to": "BW2",
+      "frame": 1683.933,
+      "p": [
+        -1277.775078059046,
+        -213.69253880900553,
+        1970.0710176674067
+      ],
+      "local": [
+        695.7744140624999,
+        -221.64080993652334,
+        59.46223449707023
+      ],
+      "id": 39,
+      "slot": 2,
+      "to_index": 2,
+      "t": -15.017791666666668,
+      "direction": [
+        -0.8917732284437596,
+        0.3274556903028321,
+        -0.3122711640854623
+      ],
+      "radius": 35.9664,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 P4 2",
+      "to": "AV",
+      "start": 1684.6,
+      "end": 1693.3889883804889,
+      "p0": [
+        -1252.4151184854986,
+        101.13080411121994,
+        1979.8094378240753
+      ],
+      "p1": [
+        -585.9605245709823,
+        -370.60786036815364,
+        2068.9970511886067
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1684.6,
+          -1252.4151184854986,
+          101.13080411121994,
+          1979.8094378240753
+        ],
+        [
+          1693.3889883804889,
+          -585.9605245709823,
+          -370.60786036815364,
+          2068.9970511886067
+        ]
+      ],
+      "from": "BW1",
+      "gun": "50 P4",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 42,
+      "slot": 3,
+      "from_index": 1,
+      "to_index": 5,
+      "radius": 1.5851426124572754,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 12.14219241142273
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 23 B 2",
+      "to": "BW2",
+      "frame": 1685.124,
+      "p": [
+        -1272.0197115868355,
+        -237.41620412378234,
+        1970.5285123367064
+      ],
+      "local": [
+        695.7744140624999,
+        -245.30080993652345,
+        59.462234497070256
+      ],
+      "id": 40,
+      "slot": 3,
+      "to_index": 2,
+      "t": -14.968166666666665,
+      "direction": [
+        -0.9068283583146486,
+        0.27556128252711115,
+        -0.31894875470578815
+      ],
+      "radius": 35.9664,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 P4 1",
+      "to": "AV",
+      "frame": 1691.7919883804889,
+      "p": [
+        -578.5505642265966,
+        -385.5763740651944,
+        2068.5911596957008
+      ],
+      "local": [
+        317.25744628906244,
+        -149.17186035156251,
+        -37.92478942871115
+      ],
+      "id": 41,
+      "slot": 0,
+      "to_index": 5,
+      "t": -14.69033381747963,
+      "direction": [
+        0.7989046934547477,
+        -0.5923612122435916,
+        0.10420885281624681
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 P4 2",
+      "to": "AV",
+      "frame": 1693.3889883804889,
+      "p": [
+        -585.9605245709823,
+        -370.60786036815364,
+        2068.9970511886067
+      ],
+      "local": [
+        317.25744628906256,
+        -162.39186035156254,
+        -37.924789428711165
+      ],
+      "id": 42,
+      "slot": 1,
+      "to_index": 5,
+      "t": -14.623792150812964,
+      "direction": [
+        0.8113909687049233,
+        -0.5743294373578608,
+        0.10858357743364803
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "flight",
+      "name": "S2 / gunhouse",
+      "to": "BW0",
+      "start": 1706.74,
+      "end": 1724.0,
+      "p0": [
+        -292.87505027697,
+        -472.7433438280187,
+        2303.517902127014
+      ],
+      "p1": [
+        -1966.6938199085112,
+        -168.01513035427485,
+        2032.9059009492369
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1706.74,
+          -292.87505027697,
+          -472.7433438280187,
+          2303.517902127014
+        ],
+        [
+          1724.0,
+          -1966.6938199085112,
+          -168.01513035427485,
+          2032.9059009492369
+        ]
+      ],
+      "from": "AV",
+      "gun": "24 C",
+      "barrel": 1,
+      "length": 28.32,
+      "id": 43,
+      "slot": 0,
+      "from_index": 5,
+      "to_index": 0,
+      "radius": 4.447929382324219,
+      "color": [
+        1.0,
+        0.472,
+        0.093
+      ],
+      "muzzle_slot": 0,
+      "muzzle_radius": 34.071139068603514
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S2 1",
+      "to": "AV",
+      "start": 1707.61,
+      "end": 1719.3109217624603,
+      "p0": [
+        -1993.9698908324053,
+        -163.29450284228366,
+        2054.330289206781
+      ],
+      "p1": [
+        -1119.6623918454727,
+        -424.7986014167575,
+        2144.660816049526
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1707.61,
+          -1993.9698908324053,
+          -163.29450284228366,
+          2054.330289206781
+        ],
+        [
+          1719.3109217624603,
+          -1119.6623918454727,
+          -424.7986014167575,
+          2144.660816049526
+        ]
+      ],
+      "from": "BW0",
+      "gun": "50 S2",
+      "barrel": 1,
+      "length": 18.59,
+      "id": 44,
+      "slot": 1,
+      "from_index": 0,
+      "to_index": 5,
+      "radius": 1.444313883781433,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 1,
+      "muzzle_radius": 11.063444349765778
+    },
+    {
+      "kind": "flight",
+      "name": "Crossing / 50 S2 2",
+      "to": "AV",
+      "start": 1709.92,
+      "end": 1721.0579217624604,
+      "p0": [
+        -1986.9947162500066,
+        -178.3780248213049,
+        2054.585078134673
+      ],
+      "p1": [
+        -1128.7374763214166,
+        -411.46570655093177,
+        2144.1624269706845
+      ],
+      "hit": true,
+      "partial": false,
+      "points": [
+        [
+          1709.92,
+          -1986.9947162500066,
+          -178.3780248213049,
+          2054.585078134673
+        ],
+        [
+          1721.0579217624604,
+          -1128.7374763214166,
+          -411.46570655093177,
+          2144.1624269706845
+        ]
+      ],
+      "from": "BW0",
+      "gun": "50 S2",
+      "barrel": -1,
+      "length": 18.59,
+      "id": 45,
+      "slot": 2,
+      "from_index": 0,
+      "to_index": 5,
+      "radius": 1.444313883781433,
+      "color": [
+        0.44,
+        0.793,
+        1.0
+      ],
+      "muzzle_slot": 2,
+      "muzzle_radius": 11.063444349765778
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S2 1",
+      "to": "AV",
+      "frame": 1719.3109217624603,
+      "p": [
+        -1119.6623918454727,
+        -424.7986014167575,
+        2144.660816049526
+      ],
+      "local": [
+        698.1489257812498,
+        -51.06363357543946,
+        12.586820602417035
+      ],
+      "id": 44,
+      "slot": 1,
+      "to_index": 5,
+      "t": -13.54371159323082,
+      "direction": [
+        0.953404403267509,
+        -0.2851618673547833,
+        0.09850255446869319
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "Crossing / 50 S2 2",
+      "to": "AV",
+      "frame": 1721.0579217624604,
+      "p": [
+        -1128.7374763214166,
+        -411.46570655093177,
+        2144.1624269706845
+      ],
+      "local": [
+        698.1489257812502,
+        -64.28363357543947,
+        12.586820602417014
+      ],
+      "id": 45,
+      "slot": 2,
+      "to_index": 5,
+      "t": -13.470919926564148,
+      "direction": [
+        0.9601854138820713,
+        -0.2607695941731827,
+        0.10021571594749462
+      ],
+      "radius": 23.6093,
+      "life": 0.745,
+      "type": 0
+    },
+    {
+      "kind": "hit",
+      "name": "S2 / gunhouse",
+      "to": "BW0",
+      "frame": 1724.0,
+      "p": [
+        -1966.6938199085112,
+        -168.01513035427485,
+        2032.9059009492369
+      ],
+      "local": [
+        -194.91350000000006,
+        -179.01740000000004,
+        83.02549999999991
+      ],
+      "id": 43,
+      "slot": 0,
+      "to_index": 0,
+      "t": -13.348333333333333,
+      "direction": [
+        -0.9716147250633477,
+        0.17688797898861694,
+        -0.15708427333567748
+      ],
+      "radius": 74.0,
+      "life": 2.7,
+      "type": 3
+    }
+  ],
+  "navigation": {
+    "A   Begleitfahrt": {
+      "max_degrees_per_frame": 0.26896,
+      "motion_peak": 1467,
+      "max_degrees_per_second": 6.455,
+      "p95_degrees_per_frame": 0.21405,
+      "max_delta_m": 126.708,
+      "max_m_per_second": 3040.99,
+      "max_apparent_zoom_percent": 1.973,
+      "final_480m": 0.0,
+      "eye_bounds": [
+        [
+          -8800.67,
+          -12693.91,
+          -351.0
+        ],
+        [
+          3883.17,
+          -849.66,
+          4058.01
+        ]
+      ]
+    },
+    "B   Totale": {
+      "max_degrees_per_frame": 0.27193,
+      "motion_peak": 2571,
+      "max_degrees_per_second": 6.526,
+      "p95_degrees_per_frame": 0.08437,
+      "max_delta_m": 20.012,
+      "max_m_per_second": 480.3,
+      "max_apparent_zoom_percent": 0.369,
+      "final_480m": 0.0,
+      "eye_bounds": [
+        [
+          -1364.46,
+          -14274.21,
+          -284.0
+        ],
+        [
+          1380.46,
+          -2388.5,
+          9075.74
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "world10.npz": "a290f51d2cbf58d6d94fa809967610065be87aedf8985a82dde19326c15dcc40",
+    "world10.json": "32e51504148a6be3fafdc34f181cf184d6b789642da6e6ee75748e89604916e8",
+    "viewcams10.py": "9e11ad98bb98f29b14cfd1b4ef1342dd88dda9651cd41a820de10922e814543f",
+    "viewengines10.py": "ecc8bdeece63b5559d41096e48dde853d3a5996412ae0fb9ea6598db99844158",
+    "viewfire10.py": "9a0156901dea3a4ee6f20ae30da35892b92e6e3ff0d54f4cdb5744497786cb07",
+    "viewassets10.py": "26ce83b490cf5cc42fb0aea00e3a86016a83c083c0004c8674b091af6118a754"
+  }
+}

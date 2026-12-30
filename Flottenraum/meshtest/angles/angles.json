@@ -1,0 +1,111 @@
+{
+  "rows": 3907,
+  "columns": 16,
+  "dtype": "<f4",
+  "resolution": [
+    1920,
+    816
+  ],
+  "fps": 24,
+  "frameBase": 0,
+  "inclusive": true,
+  "fields": "eye.xyz right.xyz up.xyz gaze.xyz focal_px shift_x_px shift_y_px shutter",
+  "cameras": [
+    {
+      "id": "C",
+      "file": "cameraC.bin",
+      "name": "C   Anflug  /  1",
+      "frameStart": 0,
+      "frameEnd": 95,
+      "sha256": "16e8436d50dd9932197c04649b537ec14621c7d6a4bec6802a1bb41ff24bc932"
+    },
+    {
+      "id": "D",
+      "file": "cameraD.bin",
+      "name": "D   Batterie  /  599",
+      "frameStart": 598,
+      "frameEnd": 623,
+      "sha256": "ca1b18496b3ccd67ff244b0e07de5e6f6530861f84cd75b743b96b224f54f760"
+    },
+    {
+      "id": "E",
+      "file": "cameraE.bin",
+      "name": "E   Hangar  /  1019",
+      "frameStart": 1018,
+      "frameEnd": 1192,
+      "sha256": "fd3148a8aa9436ec936a2d68c61f487f254c0d6132fe1ce18697541cdf266d1d"
+    },
+    {
+      "id": "F",
+      "file": "cameraF.bin",
+      "name": "F   Steuerbord  /  1409",
+      "frameStart": 1368,
+      "frameEnd": 1493,
+      "sha256": "2797299feceeada67b8b7af245d18f4885e9f0c13fa1c72313a6996a92a12640"
+    },
+    {
+      "id": "G",
+      "file": "cameraG.bin",
+      "name": "G   Glockenboje  /  2524",
+      "frameStart": 2523,
+      "frameEnd": 2666,
+      "sha256": "a65651bd9c74546976a25c8899a6e7a1b0c54f7ad500a24cce8b73ab855b91ba"
+    },
+    {
+      "id": "H",
+      "file": "cameraH.bin",
+      "name": "H   Bug  /  3044",
+      "frameStart": 3043,
+      "frameEnd": 3210,
+      "sha256": "392e483262760e6ed5af9ff6e0497badbc70fa3b613a435ed577913013c2810a"
+    },
+    {
+      "id": "I",
+      "file": "cameraI.bin",
+      "name": "I   Abgrund  /  3428",
+      "frameStart": 3427,
+      "frameEnd": 3906,
+      "sha256": "86e6017da31ce365faa9dc2347482f914661f40b48e7df216f5bae7f71970007"
+    },
+    {
+      "id": "J",
+      "file": "cameraJ.bin",
+      "name": "J   Geschossflug  /  599",
+      "frameStart": 598,
+      "frameEnd": 802,
+      "sha256": "0eb425c35c9b5030aa9562bf252ef81eebdccaf46e02a70ffc3b364579f66abb"
+    },
+    {
+      "id": "K",
+      "file": "cameraK.bin",
+      "name": "K   Katapultfahrt  /  1019",
+      "frameStart": 1018,
+      "frameEnd": 1282,
+      "sha256": "b25fb60d84612a3dde27abb9a22c729383058083dca8416fdd0ec79bd1dbe112"
+    },
+    {
+      "id": "L",
+      "file": "cameraL.bin",
+      "name": "L   Turmtreffer  /  1568",
+      "frameStart": 1567,
+      "frameEnd": 1638,
+      "sha256": "d0b3ca3ae74f3dfe15149e5b1f0c9bddf655fe69c12bb7de51db703074f90e68"
+    },
+    {
+      "id": "M",
+      "file": "cameraM.bin",
+      "name": "M   Seitengeschütz  /  1721",
+      "frameStart": 1720,
+      "frameEnd": 1794,
+      "sha256": "16678cc86ccee4ab86babc73fd2cefde9a82cebcab451fdf2426d160d9652b03"
+    },
+    {
+      "id": "N",
+      "file": "cameraN.bin",
+      "name": "N   Geschützgrube  /  887",
+      "frameStart": 886,
+      "frameEnd": 959,
+      "sha256": "f336166f1c08775b20f9fd4bc0069c31c67e5645b53affaac461651540a44dbb"
+    }
+  ]
+}

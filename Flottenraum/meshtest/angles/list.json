@@ -1,0 +1,290 @@
+[
+  {
+    "first": 0,
+    "last": 95,
+    "name": "Glockenboje",
+    "focus": "Die Breakwater steigt über der Boje auf.",
+    "unit": "first",
+    "id": 1
+  },
+  {
+    "first": 96,
+    "last": 161,
+    "name": "Im Windschatten",
+    "focus": "Der Jäger holt die weiße Eskorte ein.",
+    "unit": "first",
+    "id": 2
+  },
+  {
+    "first": 162,
+    "last": 247,
+    "name": "Aufstieg",
+    "focus": "Der Träger über dem Meer, der Jäger am Bug.",
+    "unit": "first",
+    "id": 3
+  },
+  {
+    "first": 248,
+    "last": 308,
+    "name": "Sichtung",
+    "focus": "Der schwarze Zerstörer taucht vor der Korvette auf.",
+    "unit": "first",
+    "id": 4
+  },
+  {
+    "first": 309,
+    "last": 383,
+    "name": "Gegenkurs",
+    "focus": "Anvils Heck und Geschütze.",
+    "unit": "first",
+    "id": 5
+  },
+  {
+    "first": 384,
+    "last": 434,
+    "name": "Erste Salve",
+    "focus": "Beide Rohre der Bugbatterie feuern.",
+    "unit": "first",
+    "id": 6
+  },
+  {
+    "first": 435,
+    "last": 513,
+    "name": "Streifschuss",
+    "focus": "Die Granate schrammt am roten Band entlang und prallt ab.",
+    "unit": "first",
+    "id": 7
+  },
+  {
+    "first": 514,
+    "last": 558,
+    "name": "Kreuzfeuer",
+    "focus": "Die Eskorten eröffnen das Feuer.",
+    "unit": "first",
+    "id": 8
+  },
+  {
+    "first": 559,
+    "last": 597,
+    "name": "Auftriebsverlust",
+    "focus": "Der Treffer schwächt den Auftrieb am Heck der schwarzen Vorhut.",
+    "unit": "first",
+    "id": 9
+  },
+  {
+    "first": 598,
+    "last": 705,
+    "name": "Aus dem Lauf",
+    "focus": "Eine Granate der Anvil detoniert im Inneren der Korvette.",
+    "unit": "wings",
+    "id": 10
+  },
+  {
+    "first": 706,
+    "last": 751,
+    "name": "Unter der Korvette",
+    "focus": "Die Bruchstelle öffnet sich. Lose Platten fliegen am Heck vorbei.",
+    "unit": "wings",
+    "id": 11
+  },
+  {
+    "first": 752,
+    "last": 802,
+    "name": "Durch die Trümmer",
+    "focus": "Drei Jäger ziehen zwischen Bug und Heck hoch.",
+    "unit": "wings",
+    "id": 12
+  },
+  {
+    "first": 803,
+    "last": 881,
+    "name": "Gegenkurs",
+    "focus": "Die vorderen Batterien der Breakwater erwidern das Feuer.",
+    "unit": "wings",
+    "id": 13
+  },
+  {
+    "first": 882,
+    "last": 959,
+    "name": "Batterie A",
+    "focus": "Am schwarzen Zerstörer bricht der vordere Geschützturm auf.",
+    "unit": "wings",
+    "id": 14
+  },
+  {
+    "first": 960,
+    "last": 1017,
+    "name": "Freigabe auf Bahn eins",
+    "focus": "Der Einweiser gibt dem gelben Jäger das Startsignal.",
+    "unit": "bay",
+    "id": 15
+  },
+  {
+    "first": 1018,
+    "last": 1343,
+    "name": "Durch das Flugdeck",
+    "focus": "Der gelbe Jäger reißt auf. Die Kamera passiert das Tor und holt Grau Eins ein.",
+    "unit": "bay",
+    "id": 16
+  },
+  {
+    "first": 1344,
+    "last": 1367,
+    "name": "Die Kerbe im Bug",
+    "focus": "Die Schramme vom ersten Streifschuss am roten Band des Trägers.",
+    "unit": "bay",
+    "id": 17
+  },
+  {
+    "first": 1368,
+    "last": 1407,
+    "name": "Treffer am roten Band",
+    "focus": "Das erste Geschoss dringt ins Deck ein",
+    "unit": "engage",
+    "id": 18
+  },
+  {
+    "first": 1408,
+    "last": 1493,
+    "name": "Die Hubturbine",
+    "focus": "Das zweite Geschoss kommt von unten",
+    "unit": "engage",
+    "id": 19
+  },
+  {
+    "first": 1494,
+    "last": 1566,
+    "name": "Unter dem Kiel",
+    "focus": "Die weißen Korvetten greifen an",
+    "unit": "engage",
+    "id": 20
+  },
+  {
+    "first": 1567,
+    "last": 1638,
+    "name": "Die Kühltürme",
+    "focus": "Der Jäger trifft den hinteren Aufbau",
+    "unit": "engage",
+    "id": 21
+  },
+  {
+    "first": 1639,
+    "last": 1719,
+    "name": "Breitseite",
+    "focus": "Die Schiffe ziehen aneinander vorbei",
+    "unit": "engage",
+    "id": 22
+  },
+  {
+    "first": 1720,
+    "last": 1794,
+    "name": "Das Seitengeschütz",
+    "focus": "Die Gegensalve trifft S2",
+    "unit": "engage",
+    "id": 23
+  },
+  {
+    "first": 1795,
+    "last": 1848,
+    "name": "Deckung",
+    "focus": "Der Jäger vor dem kreuzenden Zerstörer",
+    "unit": "fall",
+    "id": 24
+  },
+  {
+    "first": 1849,
+    "last": 1899,
+    "name": "Letzter Schub",
+    "focus": "Das letzte Hubtriebwerk am Heck setzt aus",
+    "unit": "fall",
+    "id": 25
+  },
+  {
+    "first": 1900,
+    "last": 1981,
+    "name": "Im Fall",
+    "focus": "Die Trümmer ziehen mit dem aufbrechenden Rumpf nach unten",
+    "unit": "fall",
+    "id": 26
+  },
+  {
+    "first": 1982,
+    "last": 2038,
+    "name": "Erster Kontakt",
+    "focus": "Der Steuerbordbug durchschlägt die Oberfläche",
+    "unit": "fall",
+    "id": 27
+  },
+  {
+    "first": 2039,
+    "last": 2077,
+    "name": "Stauchung",
+    "focus": "Das Mittelschiff knickt in der aufsteigenden Gischt ein",
+    "unit": "fall",
+    "id": 28
+  },
+  {
+    "first": 2078,
+    "last": 2160,
+    "name": "Die Flut",
+    "focus": "Beide Heckteile stürzen in die anlaufende Welle",
+    "unit": "fall",
+    "id": 29
+  },
+  {
+    "first": 2161,
+    "last": 2250,
+    "name": "Backbord",
+    "focus": "Der letzte Rest des Hecks versinkt",
+    "unit": "fall",
+    "id": 30
+  },
+  {
+    "first": 2251,
+    "last": 2370,
+    "name": "Der erste Kamm",
+    "focus": "Der aufgeworfene Wasserring erreicht die Flugbahn des Jägers.",
+    "unit": "wake",
+    "id": 31
+  },
+  {
+    "first": 2371,
+    "last": 2445,
+    "name": "Sprung über die Welle",
+    "focus": "Der Jäger zieht dicht über der Gischt hoch.",
+    "unit": "wake",
+    "id": 32
+  },
+  {
+    "first": 2446,
+    "last": 2522,
+    "name": "Vor der Front",
+    "focus": "Die Boje steht im Weg der heranrollenden Wasserwand.",
+    "unit": "wake",
+    "id": 33
+  },
+  {
+    "first": 2523,
+    "last": 2827,
+    "name": "Überflutung",
+    "focus": "Die Welle reißt die Glockenboje unter Wasser und legt den Blick auf das Wrack frei.",
+    "unit": "wake",
+    "id": 34
+  },
+  {
+    "first": 2828,
+    "last": 3262,
+    "name": "An der Flanke",
+    "focus": "Vorbei am roten Bugstreifen, der Bruchfläche und dem leeren Flugdeck.",
+    "unit": "wake",
+    "id": 35
+  },
+  {
+    "first": 3263,
+    "last": 3906,
+    "name": "Im freien Fall",
+    "focus": "Das abgerissene Heck sinkt unter dem Objektiv durch. Die Kamera hält ihren Ort und schwenkt dem Schiff nach.",
+    "unit": "wake",
+    "id": 36
+  }
+]
